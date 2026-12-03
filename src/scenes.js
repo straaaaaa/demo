@@ -1516,10 +1516,50 @@ export class PlayScene extends FNFScene {
             "Voices-Player.ogg"
         ];
         const basePath = this.data.filePath;
-        for (const key of requiredAssets) {
-            const exist = this.data.assetsExist[key];
+        const defaultImagesPath = "assets/images"; 
+        const defaultSoundsPath = "assets/sounds";
+        for (const [fileName,folder] of requiredAssets) {
+            const key = fileName.replace(/\.[^/.]+$/, "");
+            const exist = this.data.assetsExist[fileName];
+            if (fileName.endsWith('.png')) {
+                if (this.textures.exists(key)) {
+                    this.textures.remove(key);
+                }
+            } else if (fileName.endsWith('.ogg')) {
+                if (this.cache.audio.exists(key)) {
+                    this.cache.audio.remove(key);
+                }
+            }
+
+            let fullPath;
             if (exist) {
-                
+                fullPath = `${basePath}${folder}/${fileName}`;
+            } else {
+                const defaultFolder = (folder === "/images") ? defaultImagesPath : defaultSoundsPath;
+                fullPath = `${defaultFolder}/${fileName}`;
+            }
+
+            const targetRoot = exist ? basePath : defaultPath;
+            const fullPath = `${targetRoot}${folder}/${fileName}`;
+
+            if (fileName.endsWith('.png')) {
+
+                const xmlName = fileName.replace('.png', '.xml');
+
+                const hasXml = requiredAssets.some(([f]) => f === xmlName);
+
+                if (hasXml) {
+
+                    const xmlExist = this.data.assetsExist[xmlName];
+                    const xmlRoot = xmlExist ? basePath : defaultPath;
+                    const xmlFullPath = `${xmlRoot}${folder}/${xmlName}`;
+
+                    this.load.atlasXML(key, fullPath, xmlFullPath);
+                } else {
+                    this.load.image(key, fullPath);
+                }
+            } else if (fileName.endsWith('.ogg')) {
+                this.load.audio(key, fullPath);
             }
         }
     }
