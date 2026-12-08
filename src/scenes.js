@@ -1540,7 +1540,6 @@ export class PlayScene extends FNFScene {
             }
 
             const targetRoot = exist ? basePath : defaultPath;
-            const fullPath = `${targetRoot}${folder}/${fileName}`;
 
             if (fileName.endsWith('.png')) {
 
