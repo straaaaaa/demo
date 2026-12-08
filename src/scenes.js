@@ -1030,6 +1030,7 @@ export class FreeplayScene extends FNFScene {
         this.bg.setScale(1.175);
         this.events.on("cursorAccepted",async (index) => {
             this.selected = true;
+            this.soundManager.stopAll();
             this.startTransition("PlayScene",this.songDatas[index],() => {
             });
         });
