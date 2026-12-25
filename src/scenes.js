@@ -607,7 +607,7 @@ export class TitleScene extends FNFScene {
 
         this.pressed = false;
 
-        this.cameras.main.fadeIn(1000, 255, 255, 255);
+        this.cameras.main.fadeIn(5000,255,255,255);
     }
 
     onUpdate(time, delta) {
@@ -1028,18 +1028,45 @@ export class FreeplayScene extends FNFScene {
         const tintColor = Phaser.Display.Color.GetColor(songDatas[0].color[0],songDatas[0].color[1],songDatas[0].color[2]);
         this.bg.setTint(tintColor);
         this.bg.setScale(1.175);
-        this.events.on("cursorAccepted",async (index) => {
+        this.events.on("cursorAccepted", async (index) => {
             this.selected = true;
             this.soundManager.stopAll();
-            this.startTransition("PlayScene",this.songDatas[index],() => {
-            });
+
+            const diffs = this.getDifficulties(this.songDatas[index]);
+            const selectedDiff = diffs[this.curDifficulty] || "Normal";
+            const playData = { ...this.songDatas[index], difficulty: selectedDiff };
+
+            this.startTransition("PlayScene", playData, () => {});
         });
 
         this.events.on("moveCursor",(index) => {
             const currentBgColor = this.songDatas[index].color;
             this.tweenTint(this.bg,currentBgColor[0],currentBgColor[1],currentBgColor[2]);
+
+            this.changeDifficulty(0);
         })
         this.enterTransition();
+
+        this.curDifficulty = 1;
+        this.lerpScore = 0;
+        this.intendedScore = 0;
+
+        this.scoreBG = this.add.rectangle(1280, 0, 380, 66, 0x000000, 0.6)
+            .setOrigin(1, 0)
+            .setDepth(500);
+        this.scoreText = this.add.text(1270, 5, "PERSONAL BEST: 0", {
+            fontFamily: "vcr",
+            fontSize: "32px",
+            fill: "#ffffff"
+        }).setOrigin(1, 0).setDepth(501);
+
+        this.diffText = this.add.text(1280 - 190, 40, "< NORMAL >", {
+            fontFamily: "vcr",
+            fontSize: "24px",
+            fill: "#ffffff"
+        }).setOrigin(0.5, 0).setDepth(501);
+
+        this.changeDifficulty(0);
     }
 
     tweenTint(image,targetR,targetG,targetB,duration = 1000) {
@@ -1072,6 +1099,40 @@ export class FreeplayScene extends FNFScene {
         });
     }
 
+    getDifficulties(songData) {
+        if (!songData || !songData.difficulties) return ["Easy", "Normal", "Hard"];
+        if (Array.isArray(songData.difficulties)) return songData.difficulties;
+        return songData.difficulties.split(",").map(d => d.trim());
+    }
+
+    changeDifficulty(dir) {
+        if (!this.menuCursor || !this.songDatas) return;
+        const currentSong = this.songDatas[this.menuCursor.index];
+        const diffs = this.getDifficulties(currentSong);
+
+        if (dir !== 0) {
+            this.soundManager.playSE("scrollMenu");
+        }
+
+        this.curDifficulty += dir;
+        if (this.curDifficulty < 0) this.curDifficulty = diffs.length - 1;
+        if (this.curDifficulty >= diffs.length) this.curDifficulty = 0;
+
+        const diffName = diffs[this.curDifficulty];
+
+        if (diffs.length <= 1) {
+            this.diffText.setText(diffName.toUpperCase());
+        } else {
+            this.diffText.setText(`< ${diffName.toUpperCase()} >`);
+        }
+
+        if (typeof SaveManager.getScore === "function") {
+            this.intendedScore = SaveManager.getScore(currentSong.name, diffName) || 0;
+        } else {
+            this.intendedScore = 0;
+        }
+    }
+
     onUpdate(time,delta) {
         if (this.inputManager.wasPressed("back")) {
             if (!this.selected) {
@@ -1101,6 +1162,26 @@ export class FreeplayScene extends FNFScene {
             }
             i++
         }
+
+        if (!this.selected) {
+            if (this.inputManager.isRepeated("left")) {
+                this.changeDifficulty(-1);
+            }
+            if (this.inputManager.isRepeated("right")) {
+                this.changeDifficulty(1);
+            }
+        }
+
+        this.lerpScore = Math.floor(this.lerp(this.lerpScore, this.intendedScore, Math.min((delta / 1000) * 12, 1)));
+        if (Math.abs(this.lerpScore - this.intendedScore) <= 10) {
+            this.lerpScore = this.intendedScore;
+        }
+        this.scoreText.setText(`PERSONAL BEST: ${this.lerpScore}`);
+
+        const panelWidth = Math.max(this.scoreText.width + 20, 260);
+        this.scoreBG.width = panelWidth;
+        this.scoreBG.setOrigin(1, 0);
+        this.diffText.x = 1280 - (panelWidth / 2);
     }
 }
 
