@@ -1576,7 +1576,6 @@ export class PlayScene extends FNFScene {
 
         const diffSuffix = this.difficulty.toLowerCase() === "normal" ? "" : `-${this.difficulty.toLowerCase()}`;
         const chartPath = `${basePath}/data/${songName}/${songName}${diffSuffix}.json`;
-        alert(chartPath);
         this.load.json("chartData", chartPath);
 
         this.load.audio("Inst", `${basePath}/songs/${songName}/Inst.ogg`);
@@ -1605,7 +1604,6 @@ export class PlayScene extends FNFScene {
 
         const displaySongName = (typeof songInfo.song === "string") ? songInfo.song : (songInfo.songName || this.data.name);
 
-        alert("Loaded Song:"+displaySongName+"BPM:"+songInfo.bpm+songInfo);
 
 
 
@@ -1740,7 +1738,6 @@ export class PlayScene extends FNFScene {
     }
 
     startCountdown(songInfo) {
-        alert("Loaded Song:", songInfo.song, "BPM:", songInfo.bpm);
     }
 }
 
