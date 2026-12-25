@@ -1598,14 +1598,11 @@ export class PlayScene extends FNFScene {
         const songInfo = (rawChart && typeof rawChart.song === "object") ? rawChart.song : rawChart;
 
         if (!songInfo) {
-            console.error("譜面データの構造が不正です:", rawChart);
+            alert("譜面データの構造が不正です:", rawChart);
             return;
         }
 
         const displaySongName = (typeof songInfo.song === "string") ? songInfo.song : (songInfo.songName || this.data.name);
-
-
-
 
         const player1 = songInfo.player1 || "bf";
         const player2 = songInfo.player2 || "dad";
@@ -1645,7 +1642,15 @@ export class PlayScene extends FNFScene {
 
         await waitUntilLoaded(this);
 
-        this.enterTransition();
+        const CharactersAndStage = {
+            player1: player1,
+            player2: player2,
+            gf: gfVersion,
+            stage: stageName
+        }
+
+        this.createCharacters(CharactersAndStage);
+
         this.startCountdown(songInfo);
     }
 
@@ -1673,6 +1678,8 @@ export class PlayScene extends FNFScene {
                     this.load.image(name, path);
                 }
             }
+        } else {
+            this.load.image(stageName,this.findAssetPath(`images/${stageName}.png`))
         }
     }
 
@@ -1737,7 +1744,17 @@ export class PlayScene extends FNFScene {
         }
     }
 
+    createCharacters(assets) {
+        this.stage = this.add.image(640,360,assets.stage);
+
+        this.player1 = this.add.sprite(0,0,`char_tex_${assets.player1}`);
+        this.player2 = this.add.sprite(0,0,`char_tex_${assets.player2}`);
+        this.gf = this.add.sprite(0,0,`char_tex_${assets.gf}`);
+    }
+
     startCountdown(songInfo) {
+
+        this.time.delayedCall()
     }
 }
 
