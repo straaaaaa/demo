@@ -1051,7 +1051,7 @@ export class FreeplayScene extends FNFScene {
         this.lerpScore = 0;
         this.intendedScore = 0;
 
-        this.scoreBG = this.add.rectangle(1280, 0, 380, 66, 0x000000, 0.6)
+        this.scoreBG = this.add.rectangle(1280, 0, 420, 66, 0x000000, 0.6)
             .setOrigin(1, 0)
             .setDepth(500);
         this.scoreText = this.add.text(1270, 5, "PERSONAL BEST: 0", {
@@ -1563,68 +1563,171 @@ export class PlayScene extends FNFScene {
 
     init(data) {
         this.data = data;
+        this.difficulty = data.difficulty || "Normal";
     }
 
     preload() {
-      const requiredAssets = [
-        ["HURTNOTE_assets.png", "/images"],
-        ["HURTnoteSplashes.png", "/images"],
-        ["NOTE_assets.png", "/images"],
-        ["bad.png", "/images"],
-        ["combo.png", "/images"],
-        ["go.png", "/images"],
-        ["good.png", "/images"],
-        ["healthBar.png", "/images"],
-        ["noteSplashes.png", "/images"],
-        ["ready.png", "/images"],
-        ["set.png", "/images"],
-        ["shit.png", "/images"],
-        ["sick.png", "/images"],
-        ["fnf_loss_sfx.ogg", "/sounds"],
-        ["intro1.ogg", "/sounds"],
-        ["intro2.ogg", "/sounds"],
-        ["intro3.ogg", "/sounds"],
-        ["introGo.ogg", "/sounds"],
-      ];
+        this.loadCommonAssets();
 
-      // XMLを持つファイル名のリスト（判定用）
-      const atlasList = [
-        "HURTNOTE_assets.png",
-        "HURTnoteSplashes.png",
-        "NOTE_assets.png",
-        "noteSplashes.png"
-      ];
+        this.clearSongCache();
 
-      const basePath = this.data.filePath;
-      const defaultPath = "assets";
+        const songName = this.data.name;
+        const basePath = this.data.filePath;
 
-      for (const [fileName, folder] of requiredAssets) {
-        const key = fileName.replace(/\.[^/.]+$/, "");
-        const exist = this.data.assetsExist[fileName];
-        const targetRoot = exist ? basePath : defaultPath;
-        const fullPath = `${targetRoot}${folder}/${fileName}`;
+        const diffSuffix = this.difficulty.toLowerCase() === "normal" ? "" : `-${this.difficulty.toLowerCase()}`;
+        const chartPath = `${basePath}/data/${songName}/${songName}${diffSuffix}.json`;
+        this.load.json("chartData", chartPath);
 
-        if (fileName.endsWith('.png')) {
-          if (this.textures.exists(key)) {
-            this.textures.remove(key);
-          }
+        this.load.audio("Inst", `${basePath}/songs/${songName}/Inst.ogg`);
 
-          if (atlasList.includes(fileName)) {
-            const xmlName = fileName.replace('.png', '.xml');
-            const xmlExist = this.data.assetsExist[xmlName];
-            const xmlRoot = xmlExist ? basePath : defaultPath;
-            const xmlFullPath = `${xmlRoot}${folder}/${xmlName}`;
-            this.load.atlasXML(key, fullPath, xmlFullPath);
-          } else {
-            this.load.image(key, fullPath);
-          }
-        } else if (fileName.endsWith('.ogg')) {
-          if (this.cache.audio.exists(key)) {
-            this.cache.audio.remove(key);
-          }
-          this.load.audio(key, fullPath);
+        if (this.data.assetsExist["Voices.ogg"]) {
+            this.load.audio("Voices", `${basePath}/songs/${songName}/Voices.ogg`);
+        } else {
+            if (this.data.assetsExist["Voices-Player.ogg"]) {
+                this.load.audio("Voices-Player", `${basePath}/songs/${songName}/Voices-Player.ogg`);
+            }
+            if (this.data.assetsExist["Voices-Opponent.ogg"]) {
+                this.load.audio("Voices-Opponent", `${basePath}/songs/${songName}/Voices-Opponent.ogg`);
+            }
         }
-      }
     }
 
+    async onCreate() {
+        const rawChart = this.cache.json.get("chartData");
+        const songInfo = rawChart.song;
+
+        const player1 = songInfo.player1 || "bf";
+        const player2 = songInfo.player2 || "dad";
+        const gfVersion = songInfo.gfVersion || songInfo.player3 || "gf";
+        const stageName = songInfo.stage || "stage";
+
+        const charNames = [...new Set([player1, player2, gfVersion])];
+        for (const charName of charNames) {
+            const jsonPath = await this.findAssetPath(`characters/${charName}.json`);
+            if (jsonPath) {
+                this.load.json(`char_json_${charName}`, jsonPath);
+            }
+        }
+
+        const stageJsonPath = await this.findAssetPath(`stages/${stageName}.json`);
+        if (stageJsonPath) {
+            this.load.json(`stage_json_${stageName}`, stageJsonPath);
+        }
+
+        await waitUntilLoaded(this);
+
+        for (const charName of charNames) {
+            const charData = this.cache.json.get(`char_json_${charName}`);
+            if (charData && charData.image) {
+                const imgPath = await this.findAssetPath(`images/${charData.image}.png`);
+                const xmlPath = await this.findAssetPath(`images/${charData.image}.xml`);
+                if (imgPath && xmlPath) {
+                    if (this.textures.exists(`char_tex_${charName}`)) {
+                        this.textures.remove(`char_tex_${charName}`);
+                    }
+                    this.load.atlasXML(`char_tex_${charName}`, imgPath, xmlPath);
+                }
+            }
+        }
+
+        await this.loadStageImages(stageName);
+
+        await waitUntilLoaded(this);
+
+        this.enterTransition();
+        this.startCountdown(songInfo);
+    }
+
+    async findAssetPath(subPath) {
+        const candidates = [
+            `${this.data.filePath}/${subPath}`,
+            `mods/${subPath}`,
+            `assets/shared/${subPath}`,
+            `assets/${subPath}`
+        ];
+        for (const path of candidates) {
+            if (await checkFileExists(path)) {
+                return path;
+            }
+        }
+        return null;
+    }
+
+    async loadStageImages(stageName) {
+        if (stageName === "stage") {
+            const assets = ["stageback", "stagefront", "stage_light", "stagecurtains"];
+            for (const name of assets) {
+                const path = await this.findAssetPath(`images/${name}.png`);
+                if (path) {
+                    this.load.image(name, path);
+                }
+            }
+        }
+    }
+
+    clearSongCache() {
+        if (this.cache.json.exists("chartData")) this.cache.json.remove("chartData");
+        ["Inst", "Voices", "Voices-Player", "Voices-Opponent"].forEach(key => {
+            if (this.cache.audio.exists(key)) this.cache.audio.remove(key);
+        });
+    }
+
+    loadCommonAssets() {
+        const requiredAssets = [
+            ["HURTNOTE_assets.png", "/images"],
+            ["HURTnoteSplashes.png", "/images"],
+            ["NOTE_assets.png", "/images"],
+            ["bad.png", "/images"],
+            ["combo.png", "/images"],
+            ["go.png", "/images"],
+            ["good.png", "/images"],
+            ["healthBar.png", "/images"],
+            ["noteSplashes.png", "/images"],
+            ["ready.png", "/images"],
+            ["set.png", "/images"],
+            ["shit.png", "/images"],
+            ["sick.png", "/images"],
+            ["fnf_loss_sfx.ogg", "/sounds"],
+            ["intro1.ogg", "/sounds"],
+            ["intro2.ogg", "/sounds"],
+            ["intro3.ogg", "/sounds"],
+            ["introGo.ogg", "/sounds"],
+        ];
+
+        const atlasList = [
+            "HURTNOTE_assets.png",
+            "HURTnoteSplashes.png",
+            "NOTE_assets.png",
+            "noteSplashes.png"
+        ];
+
+        const basePath = this.data.filePath;
+        const defaultPath = "assets";
+
+        for (const [fileName, folder] of requiredAssets) {
+            const key = fileName.replace(/\.[^/.]+$/, "");
+            const exist = this.data.assetsExist[fileName];
+            const targetRoot = exist ? basePath : defaultPath;
+            const fullPath = `${targetRoot}${folder}/${fileName}`;
+
+            if (fileName.endsWith('.png')) {
+                if (this.textures.exists(key)) this.textures.remove(key);
+                if (atlasList.includes(fileName)) {
+                    const xmlName = fileName.replace('.png', '.xml');
+                    const xmlRoot = this.data.assetsExist[xmlName] ? basePath : defaultPath;
+                    this.load.atlasXML(key, fullPath, `${xmlRoot}${folder}/${xmlName}`);
+                } else {
+                    this.load.image(key, fullPath);
+                }
+            } else if (fileName.endsWith('.ogg')) {
+                if (this.cache.audio.exists(key)) this.cache.audio.remove(key);
+                this.load.audio(key, fullPath);
+            }
+        }
+    }
+
+    startCountdown(songInfo) {
+        alert("Loaded Song:", songInfo.song, "BPM:", songInfo.bpm);
+    }
 }
+
