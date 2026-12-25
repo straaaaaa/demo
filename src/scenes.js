@@ -1595,6 +1595,7 @@ export class PlayScene extends FNFScene {
 
     async onCreate() {
         const rawChart = this.cache.json.get("chartData");
+        alert(rawChart);
         
         const songInfo = (rawChart && typeof rawChart.song === "object") ? rawChart.song : rawChart;
 
