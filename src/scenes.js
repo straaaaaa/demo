@@ -1576,6 +1576,7 @@ export class PlayScene extends FNFScene {
 
         const diffSuffix = this.difficulty.toLowerCase() === "normal" ? "" : `-${this.difficulty.toLowerCase()}`;
         const chartPath = `${basePath}/data/${songName}/${songName}${diffSuffix}.json`;
+        alert(chartPath);
         this.load.json("chartData", chartPath);
 
         this.load.audio("Inst", `${basePath}/songs/${songName}/Inst.ogg`);
@@ -1714,7 +1715,7 @@ export class PlayScene extends FNFScene {
         ];
 
         const basePath = this.data.filePath;
-        const defaultPath = "assets";
+        const defaultPath = "assets/shared";
 
         for (const [fileName, folder] of requiredAssets) {
             const key = fileName.replace(/\.[^/.]+$/, "");
