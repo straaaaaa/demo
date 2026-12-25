@@ -1594,7 +1594,19 @@ export class PlayScene extends FNFScene {
 
     async onCreate() {
         const rawChart = this.cache.json.get("chartData");
-        const songInfo = rawChart.song;
+        
+        const songInfo = (rawChart && typeof rawChart.song === "object") ? rawChart.song : rawChart;
+
+        if (!songInfo) {
+            console.error("譜面データの構造が不正です:", rawChart);
+            return;
+        }
+
+        const displaySongName = (typeof songInfo.song === "string") ? songInfo.song : (songInfo.songName || this.data.name);
+
+        alert("Loaded Song:", displaySongName, "BPM:", songInfo.bpm, songInfo);
+
+
 
         const player1 = songInfo.player1 || "bf";
         const player2 = songInfo.player2 || "dad";
