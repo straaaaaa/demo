@@ -1762,7 +1762,7 @@ export class PlayScene extends FNFScene {
         this.player2 = this.add.sprite(0,0,`char_tex_${assets.player2}`);
         this.gf = this.add.sprite(0,0,`char_tex_${assets.gf}`);
 
-        const stage_json = this.cache.json.get(`stage_json_${stageName}`);
+        const stage_json = this.cache.json.get(`stage_json_${assets.stage}`);
 
         this.player1.setPosition(stage_json.boyfriend[0],stage_json.boyfriend[1]);
         this.player2.setPosition(stage_json.opponent[0],stage_json.opponent[1]);
