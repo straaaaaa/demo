@@ -1633,7 +1633,7 @@ export class PlayScene extends FNFScene {
                     if (this.textures.exists(`char_tex_${charName}`)) {
                         this.textures.remove(`char_tex_${charName}`);
                     }
-                    this.load.atlasXML(`char_tex_${charName}`, imgPath, xmlPath);
+                    this.load.atlas(`char_tex_${charName}`, imgPath, xmlPath);
                 }
             }
         }
