@@ -1759,12 +1759,7 @@ export class PlayScene extends FNFScene {
             this.stage = this.add.image(640,360,assets.stage).setOrigin(0.5,0.5);
         }
 
-        const stage_json = this.cache.json.get(`stage_json_${assets.stage}`) || {
-            boyfriend:,
-            opponent:,
-            girlfriend:,
-            defaultZoom: 0.9
-        };
+        const stage_json = this.cache.json.get(`stage_json_${assets.stage}`);
 
         if (stage_json.defaultZoom) {
             this.cameras.main.setZoom(stage_json.defaultZoom);
