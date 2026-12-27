@@ -1628,12 +1628,12 @@ export class PlayScene extends FNFScene {
             const charData = this.cache.json.get(`char_json_${charName}`);
             if (charData && charData.image) {
                 const imgPath = await this.findAssetPath(`images/${charData.image}.png`);
-                const xmlPath = await this.findAssetPath(`images/${charData.image}.json`);
-                if (imgPath && xmlPath) {
+                const jsonPath = await this.findAssetPath(`images/${charData.image}.json`);
+                if (imgPath && jsonPath) {
                     if (this.textures.exists(`char_tex_${charName}`)) {
                         this.textures.remove(`char_tex_${charName}`);
                     }
-                    this.load.atlas(`char_tex_${charName}`, imgPath, xmlPath);
+                    this.load.atlas(`char_tex_${charName}`,imgPath,jsonPath);
                 }
             }
         }
