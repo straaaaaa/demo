@@ -1748,19 +1748,19 @@ export class PlayScene extends FNFScene {
         if (assets.stage === "stage") {
             const assets = ["stageback", "stagefront", "stage_light", "stagecurtains"];
             this.stage = [
-                this.add.image(-600,-200,"stageback").setScale(1.0),
-                this.add.image(-650,600,"stagefront").setScale(1.1),
-                this.add.image(-125,-100,"stage_light").setScale(1.1),
-                this.add.image(1225,-100,"stage_light").setFlipX(true).setScale(1.1),
-                this.add.image(-500,-300,"stagecurtains").setScale(0.9)
+                this.add.image(-600,-200,"stageback").setScale(1.0).setOrigin(0,0),
+                this.add.image(-650,600,"stagefront").setScale(1.1).setOrigin(0,0),
+                this.add.image(-125,-100,"stage_light").setScale(1.1).setOrigin(0,0),
+                this.add.image(1225,-100,"stage_light").setFlipX(true).setScale(1.1).setOrigin(0,0),
+                this.add.image(-500,-300,"stagecurtains").setScale(0.9).setOrigin(0,0)
             ];
         } else {
             this.stage = this.add.image(640,360,assets.stage).setOrigin(0.5,0.5);
         }
 
-        this.player1 = this.add.sprite(0,0,`char_tex_${assets.player1}`);
-        this.player2 = this.add.sprite(0,0,`char_tex_${assets.player2}`);
-        this.gf = this.add.sprite(0,0,`char_tex_${assets.gf}`);
+        this.player1 = this.add.sprite(0,0,`char_tex_${assets.player1}`).setOrigin(0,0);
+        this.player2 = this.add.sprite(0,0,`char_tex_${assets.player2}`).setOrigin(0,0);
+        this.gf = this.add.sprite(0,0,`char_tex_${assets.gf}`).setOrigin(0,0);
 
         const stage_json = this.cache.json.get(`stage_json_${assets.stage}`);
 
