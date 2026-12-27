@@ -1612,7 +1612,6 @@ export class PlayScene extends FNFScene {
         const charNames = [...new Set([player1, player2, gfVersion])];
         for (const charName of charNames) {
             const jsonPath = await this.findAssetPath(`characters/${charName}.json`);
-            alert(jsonPath);
             if (jsonPath) {
                 this.load.json(`char_json_${charName}`, jsonPath);
             }
@@ -1628,8 +1627,8 @@ export class PlayScene extends FNFScene {
         for (const charName of charNames) {
             const charData = this.cache.json.get(`char_json_${charName}`);
             if (charData && charData.image) {
-                const imgPath = await this.findAssetPath(`images/characters/${charData.image}.png`);
-                const xmlPath = await this.findAssetPath(`images/characters/${charData.image}.json`);
+                const imgPath = await this.findAssetPath(`images/${charData.image}.png`);
+                const xmlPath = await this.findAssetPath(`images/${charData.image}.json`);
                 if (imgPath && xmlPath) {
                     if (this.textures.exists(`char_tex_${charName}`)) {
                         this.textures.remove(`char_tex_${charName}`);
