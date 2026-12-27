@@ -1679,7 +1679,8 @@ export class PlayScene extends FNFScene {
                 }
             }
         } else {
-            this.load.image(stageName,this.findAssetPath(`images/${stageName}.png`))
+            const path = await this.findAssetPath(`images/${name}.png`);
+            this.load.image(stageName,path)
         }
     }
 
@@ -1748,25 +1749,87 @@ export class PlayScene extends FNFScene {
         if (assets.stage === "stage") {
             const assets = ["stageback", "stagefront", "stage_light", "stagecurtains"];
             this.stage = [
-                this.add.image(-600,-200,"stageback").setScale(1.0).setOrigin(0,0),
-                this.add.image(-650,600,"stagefront").setScale(1.1).setOrigin(0,0),
-                this.add.image(-125,-100,"stage_light").setScale(1.1).setOrigin(0,0),
-                this.add.image(1225,-100,"stage_light").setFlipX(true).setScale(1.1).setOrigin(0,0),
-                this.add.image(-500,-300,"stagecurtains").setScale(0.9).setOrigin(0,0)
+                this.add.image(-600,-200,"stageback").setScale(1.0).setOrigin(0,0).setDepth(100),
+                this.add.image(-650,600,"stagefront").setScale(1.1).setOrigin(0,0).setDepth(200),
+                this.add.image(-125,-100,"stage_light").setScale(1.1).setOrigin(0,0).setDepth(300),
+                this.add.image(1225,-100,"stage_light").setFlipX(true).setScale(1.1).setOrigin(0,0).setDepth(300),
+                this.add.image(-500,-300,"stagecurtains").setScale(0.9).setOrigin(0,0).setDepth(400)
             ];
         } else {
             this.stage = this.add.image(640,360,assets.stage).setOrigin(0.5,0.5);
         }
 
-        this.player1 = this.add.sprite(0,0,`char_tex_${assets.player1}`).setOrigin(0,0);
-        this.player2 = this.add.sprite(0,0,`char_tex_${assets.player2}`).setOrigin(0,0);
-        this.gf = this.add.sprite(0,0,`char_tex_${assets.gf}`).setOrigin(0,0);
+        const stage_json = this.cache.json.get(`stage_json_${assets.stage}`) || {
+            boyfriend:,
+            opponent:,
+            girlfriend:,
+            defaultZoom: 0.9
+        };
 
-        const stage_json = this.cache.json.get(`stage_json_${assets.stage}`);
+        if (stage_json.defaultZoom) {
+            this.cameras.main.setZoom(stage_json.defaultZoom);
+        }
 
-        this.player1.setPosition(stage_json.boyfriend[0],stage_json.boyfriend[1]);
-        this.player2.setPosition(stage_json.opponent[0],stage_json.opponent[1]);
-        this.gf.setPosition(stage_json.girlfriend[0],stage_json.girlfriend[1]);
+        const setupCharacter = (charName, stagePos, isPlayer, depth) => {
+            const texKey = `char_tex_${charName}`;
+            const charJson = this.cache.json.get(`char_json_${charName}`);
+
+            const sprite = this.add.sprite(0, 0, texKey).setOrigin(0, 0).setDepth(depth);
+
+            if (charJson) {
+                const scale = charJson.scale || 1;
+                sprite.setScale(scale);
+
+                const offsetX = charJson.position ? charJson.position[0] : 0;
+                const offsetY = charJson.position ? charJson.position[1] : 0;
+                sprite.setPosition(stagePos[0] + offsetX, stagePos[1] + offsetY);
+
+                let flipX = Boolean(charJson.flip_x);
+                if (isPlayer) flipX = !flipX;
+                sprite.setFlipX(flipX);
+
+                if (Array.isArray(charJson.animations)) {
+                    charJson.animations.forEach(animData => {
+                        const animKey = `${charName}_${animData.anim}`;
+                        if (!this.anims.exists(animKey)) {
+                            const allFrames = this.textures.get(texKey).getFrameNames();
+                            let matchedFrames = allFrames
+                                .filter(name => name.startsWith(animData.name))
+                                .sort();
+
+                            if (animData.indices && animData.indices.length > 0) {
+                                matchedFrames = animData.indices
+                                    .map(idx => matchedFrames[idx])
+                                    .filter(Boolean);
+                            }
+
+                            if (matchedFrames.length > 0) {
+                                this.anims.create({
+                                    key: animKey,
+                                    frames: matchedFrames.map(frame => ({ key: texKey, frame })),
+                                    frameRate: animData.fps || 24,
+                                    repeat: animData.loop ? -1 : 0
+                                });
+                            }
+                        }
+                    });
+                }
+
+                if (this.anims.exists(`${charName}_idle`)) {
+                    sprite.play(`${charName}_idle`);
+                } else if (this.anims.exists(`${charName}_danceLeft`)) {
+                    sprite.play(`${charName}_danceLeft`);
+                }
+            } else {
+                sprite.setPosition(stagePos[0], stagePos[1]);
+            }
+
+            return sprite;
+        };
+
+        this.gf = setupCharacter(assets.gf, stage_json.girlfriend, false, 1000);
+        this.player2 = setupCharacter(assets.player2, stage_json.opponent, false, 2000);
+        this.player1 = setupCharacter(assets.player1, stage_json.boyfriend, true, 3000);
     }
 
     startCountdown(songInfo) {
