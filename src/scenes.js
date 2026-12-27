@@ -1627,8 +1627,8 @@ export class PlayScene extends FNFScene {
         for (const charName of charNames) {
             const charData = this.cache.json.get(`char_json_${charName}`);
             if (charData && charData.image) {
-                const imgPath = await this.findAssetPath(`images/${charData.image}.png`);
-                const xmlPath = await this.findAssetPath(`images/${charData.image}.xml`);
+                const imgPath = await this.findAssetPath(`images/characters/${charData.image}.png`);
+                const xmlPath = await this.findAssetPath(`images/characters/${charData.image}.xml`);
                 if (imgPath && xmlPath) {
                     if (this.textures.exists(`char_tex_${charName}`)) {
                         this.textures.remove(`char_tex_${charName}`);
