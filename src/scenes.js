@@ -1841,6 +1841,7 @@ export class PlayScene extends FNFScene {
     }
 
     startCountdown(songInfo) {
+        this.cameras.main.fadeIn(1000, 0, 0, 0);
 
         this.time.delayedCall()
     }
