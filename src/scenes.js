@@ -1825,14 +1825,15 @@ export class PlayScene extends FNFScene {
         this.gf = setupCharacter(assets.gf, stage_json.girlfriend, false, 1000);
         this.player2 = setupCharacter(assets.player2, stage_json.opponent, false, 2000);
         this.player1 = setupCharacter(assets.player1, stage_json.boyfriend, true, 3000);
-        const camTargetX = this.player2.x + (this.player2.displayWidth / 2) + 150;
-        const camTargetY = this.player2.y + (this.player2.displayHeight / 2) - 100;
 
         if (assets.player2 === assets.gf) {
             this.gf.visible = false;
             this.player2.setPosition(this.gf.x,this.gf.y);
             this.player2.setDepth(this.gf.depth);
         }
+
+        const camTargetX = this.player2.x + (this.player2.displayWidth / 2) + 150;
+        const camTargetY = this.player2.y + (this.player2.displayHeight / 2) - 100;
 
         this.camFollow = this.add.zone(camTargetX,camTargetY);
         this.cameras.main.startFollow(this.camFollow,true,0.04,0.04);
