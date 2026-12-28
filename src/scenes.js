@@ -1491,7 +1491,7 @@ export class OptionScene extends FNFScene {
                     startx = 540;
                     columns = 2;
     
-                    const labelText = this.drawText(140, 0, `${itemKey}`, "normal", 0);
+                    const labelText = this.drawText(140, 0, `${itemKey}`, "bold", 0);
                     this.labels.push(labelText);
     
                     const key1Text = this.drawText(540, 0, `${item.value[0] ?? "---"}`, "normal", 0);
