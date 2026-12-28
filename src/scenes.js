@@ -1859,35 +1859,35 @@ export class PlayScene extends FNFScene {
                         break;
                     case 2:
                         this.soundManager.playSE("intro2");
-                        const img = this.add.image(640,360,"ready").setDepth(5000);
+                        const img1 = this.add.image(640,360,"ready").setDepth(5000);
                         this.tweens.add({
-                            targets: img,
+                            targets: img1,
                             alpha: 0,
                             duration: BI,
                             ease: "Linear",
-                            onComplete: () => img.destroy()
+                            onComplete: () => img1.destroy()
                         })
                         break;
                     case 1:
                         this.soundManager.playSE("intro1");
-                        const img = this.add.image(640,360,"set").setDepth(5000);
+                        const img2 = this.add.image(640,360,"set").setDepth(5000);
                         this.tweens.add({
-                            targets: img,
+                            targets: img2,
                             alpha: 0,
                             duration: BI,
                             ease: "Linear",
-                            onComplete: () => img.destroy()
+                            onComplete: () => img2.destroy()
                         })
                         break;
                     case 0:
                         this.soundManager.playSE("introGo");
-                        const img = this.add.image(640,360,"go").setDepth(5000);
+                        const img3 = this.add.image(640,360,"go").setDepth(5000);
                         this.tweens.add({
-                            targets: img,
+                            targets: img3,
                             alpha: 0,
                             duration: BI,
                             ease: "Linear",
-                            onComplete: () => img.destroy()
+                            onComplete: () => img3.destroy()
                         })
                         break;
                 }
