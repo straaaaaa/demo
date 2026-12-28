@@ -1602,6 +1602,8 @@ export class PlayScene extends FNFScene {
             return;
         }
 
+        this.chartData = songInfo;
+
         const displaySongName = (typeof songInfo.song === "string") ? songInfo.song : (songInfo.songName || this.data.name);
 
         const player1 = songInfo.player1 || "bf";
@@ -1842,9 +1844,58 @@ export class PlayScene extends FNFScene {
     }
 
     startCountdown(songInfo) {
-        this.cameras.main.fadeIn(1000, 0, 0, 0);
+        this.cameras.main.fadeIn(500, 0, 0, 0);
 
-        this.time.delayedCall()
+        const BI = 60 / this.chartData.bpm * 1000;
+
+        let count = 3;
+
+        this.time.addEvent({
+            delay: BI,
+            callback: ()=> {
+                switch (count) {
+                    case 3:
+                        this.soundManager.playSE("intro3");
+                        break;
+                    case 2:
+                        this.soundManager.playSE("intro2");
+                        const img = this.add.image(640,360,"ready").setDepth(5000);
+                        this.tweens.add({
+                            targets: img,
+                            alpha: 0,
+                            duration: BI,
+                            ease: "Linear",
+                            onComplete: () => img.destroy();
+                        })
+                        break;
+                    case 1:
+                        this.soundManager.playSE("intro1");
+                        const img = this.add.image(640,360,"set").setDepth(5000);
+                        this.tweens.add({
+                            targets: img,
+                            alpha: 0,
+                            duration: BI,
+                            ease: "Linear",
+                            onComplete: () => img.destroy();
+                        })
+                        break;
+                    case 0:
+                        this.soundManager.playSE("introGo");
+                        const img = this.add.image(640,360,"go").setDepth(5000);
+                        this.tweens.add({
+                            targets: img,
+                            alpha: 0,
+                            duration: BI,
+                            ease: "Linear",
+                            onComplete: () => img.destroy();
+                        })
+                        break;
+                }
+
+                count --;
+            },
+            callbackScope: this,
+            repeat: 3
+        })
     }
 }
-
