@@ -1865,7 +1865,7 @@ export class PlayScene extends FNFScene {
                             alpha: 0,
                             duration: BI,
                             ease: "Linear",
-                            onComplete: () => img.destroy();
+                            onComplete: () => img.destroy()
                         })
                         break;
                     case 1:
@@ -1876,7 +1876,7 @@ export class PlayScene extends FNFScene {
                             alpha: 0,
                             duration: BI,
                             ease: "Linear",
-                            onComplete: () => img.destroy();
+                            onComplete: () => img.destroy()
                         })
                         break;
                     case 0:
@@ -1887,7 +1887,7 @@ export class PlayScene extends FNFScene {
                             alpha: 0,
                             duration: BI,
                             ease: "Linear",
-                            onComplete: () => img.destroy();
+                            onComplete: () => img.destroy()
                         })
                         break;
                 }
