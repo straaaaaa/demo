@@ -1,0 +1,3815 @@
+{
+  "frames": {
+    "GF Cheer0000": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 657
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 657
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0001": {
+      "frame": {
+        "x": 709,
+        "y": 0,
+        "w": 703,
+        "h": 657
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 703,
+        "h": 657
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0002": {
+      "frame": {
+        "x": 1422,
+        "y": 0,
+        "w": 703,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3,
+        "w": 703,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0003": {
+      "frame": {
+        "x": 2135,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0004": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0005": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0006": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0007": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0008": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0009": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0010": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0011": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0012": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0013": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0014": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0015": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0016": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0017": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0018": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0019": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Cheer0020": {
+      "frame": {
+        "x": 2844,
+        "y": 0,
+        "w": 699,
+        "h": 654
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 699,
+        "h": 654
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 657
+      }
+    },
+    "GF Dancing Beat0000": {
+      "frame": {
+        "x": 3553,
+        "y": 0,
+        "w": 699,
+        "h": 634
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 14,
+        "w": 699,
+        "h": 634
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0001": {
+      "frame": {
+        "x": 4262,
+        "y": 0,
+        "w": 703,
+        "h": 634
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 14,
+        "w": 703,
+        "h": 634
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0002": {
+      "frame": {
+        "x": 4975,
+        "y": 0,
+        "w": 703,
+        "h": 632
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 16,
+        "w": 703,
+        "h": 632
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0003": {
+      "frame": {
+        "x": 5688,
+        "y": 0,
+        "w": 699,
+        "h": 632
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 16,
+        "w": 699,
+        "h": 632
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0004": {
+      "frame": {
+        "x": 6397,
+        "y": 0,
+        "w": 699,
+        "h": 635
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 13,
+        "w": 699,
+        "h": 635
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0005": {
+      "frame": {
+        "x": 7106,
+        "y": 0,
+        "w": 699,
+        "h": 635
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 13,
+        "w": 699,
+        "h": 635
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0006": {
+      "frame": {
+        "x": 0,
+        "y": 667,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 11,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0007": {
+      "frame": {
+        "x": 709,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0008": {
+      "frame": {
+        "x": 709,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0009": {
+      "frame": {
+        "x": 709,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0010": {
+      "frame": {
+        "x": 1418,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0011": {
+      "frame": {
+        "x": 1418,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0012": {
+      "frame": {
+        "x": 1418,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0013": {
+      "frame": {
+        "x": 2127,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0014": {
+      "frame": {
+        "x": 2127,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0015": {
+      "frame": {
+        "x": 2836,
+        "y": 667,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 12,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0016": {
+      "frame": {
+        "x": 3545,
+        "y": 667,
+        "w": 703,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 12,
+        "w": 703,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0017": {
+      "frame": {
+        "x": 4258,
+        "y": 667,
+        "w": 703,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 12,
+        "w": 703,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0018": {
+      "frame": {
+        "x": 4971,
+        "y": 667,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 12,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0019": {
+      "frame": {
+        "x": 5680,
+        "y": 667,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 11,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0020": {
+      "frame": {
+        "x": 6389,
+        "y": 667,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 11,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0021": {
+      "frame": {
+        "x": 7098,
+        "y": 667,
+        "w": 699,
+        "h": 638
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 10,
+        "w": 699,
+        "h": 638
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0022": {
+      "frame": {
+        "x": 0,
+        "y": 1325,
+        "w": 699,
+        "h": 643
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 5,
+        "w": 699,
+        "h": 643
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0023": {
+      "frame": {
+        "x": 0,
+        "y": 1325,
+        "w": 699,
+        "h": 643
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 5,
+        "w": 699,
+        "h": 643
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0024": {
+      "frame": {
+        "x": 0,
+        "y": 1325,
+        "w": 699,
+        "h": 643
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 5,
+        "w": 699,
+        "h": 643
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0025": {
+      "frame": {
+        "x": 709,
+        "y": 1325,
+        "w": 699,
+        "h": 642
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 6,
+        "w": 699,
+        "h": 642
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0026": {
+      "frame": {
+        "x": 709,
+        "y": 1325,
+        "w": 699,
+        "h": 642
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 6,
+        "w": 699,
+        "h": 642
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0027": {
+      "frame": {
+        "x": 709,
+        "y": 1325,
+        "w": 699,
+        "h": 642
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 6,
+        "w": 699,
+        "h": 642
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0028": {
+      "frame": {
+        "x": 1418,
+        "y": 1325,
+        "w": 699,
+        "h": 642
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 6,
+        "w": 699,
+        "h": 642
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat0029": {
+      "frame": {
+        "x": 1418,
+        "y": 1325,
+        "w": 699,
+        "h": 642
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 6,
+        "w": 699,
+        "h": 642
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0000": {
+      "frame": {
+        "x": 2127,
+        "y": 1325,
+        "w": 699,
+        "h": 635
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 13,
+        "w": 699,
+        "h": 635
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0001": {
+      "frame": {
+        "x": 2836,
+        "y": 1325,
+        "w": 703,
+        "h": 635
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 13,
+        "w": 703,
+        "h": 635
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0002": {
+      "frame": {
+        "x": 3549,
+        "y": 1325,
+        "w": 703,
+        "h": 619
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 29,
+        "w": 703,
+        "h": 619
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0003": {
+      "frame": {
+        "x": 4262,
+        "y": 1325,
+        "w": 699,
+        "h": 619
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 29,
+        "w": 699,
+        "h": 619
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0004": {
+      "frame": {
+        "x": 4971,
+        "y": 1325,
+        "w": 699,
+        "h": 607
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 41,
+        "w": 699,
+        "h": 607
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0005": {
+      "frame": {
+        "x": 5680,
+        "y": 1325,
+        "w": 699,
+        "h": 607
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 41,
+        "w": 699,
+        "h": 607
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0006": {
+      "frame": {
+        "x": 6389,
+        "y": 1325,
+        "w": 699,
+        "h": 626
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 22,
+        "w": 699,
+        "h": 626
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0007": {
+      "frame": {
+        "x": 709,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0008": {
+      "frame": {
+        "x": 709,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0009": {
+      "frame": {
+        "x": 709,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0010": {
+      "frame": {
+        "x": 1418,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0011": {
+      "frame": {
+        "x": 1418,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0012": {
+      "frame": {
+        "x": 1418,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0013": {
+      "frame": {
+        "x": 2127,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0014": {
+      "frame": {
+        "x": 2127,
+        "y": 667,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0015": {
+      "frame": {
+        "x": 2836,
+        "y": 667,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 12,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0016": {
+      "frame": {
+        "x": 3545,
+        "y": 667,
+        "w": 703,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 12,
+        "w": 703,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0017": {
+      "frame": {
+        "x": 4258,
+        "y": 667,
+        "w": 703,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 12,
+        "w": 703,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0018": {
+      "frame": {
+        "x": 4971,
+        "y": 667,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 12,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0019": {
+      "frame": {
+        "x": 5680,
+        "y": 667,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 11,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0020": {
+      "frame": {
+        "x": 6389,
+        "y": 667,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 11,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0021": {
+      "frame": {
+        "x": 7098,
+        "y": 667,
+        "w": 699,
+        "h": 638
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 10,
+        "w": 699,
+        "h": 638
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0022": {
+      "frame": {
+        "x": 0,
+        "y": 1325,
+        "w": 699,
+        "h": 643
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 5,
+        "w": 699,
+        "h": 643
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0023": {
+      "frame": {
+        "x": 0,
+        "y": 1325,
+        "w": 699,
+        "h": 643
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 5,
+        "w": 699,
+        "h": 643
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0024": {
+      "frame": {
+        "x": 0,
+        "y": 1325,
+        "w": 699,
+        "h": 643
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 5,
+        "w": 699,
+        "h": 643
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0025": {
+      "frame": {
+        "x": 709,
+        "y": 1325,
+        "w": 699,
+        "h": 642
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 6,
+        "w": 699,
+        "h": 642
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0026": {
+      "frame": {
+        "x": 709,
+        "y": 1325,
+        "w": 699,
+        "h": 642
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 6,
+        "w": 699,
+        "h": 642
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0027": {
+      "frame": {
+        "x": 709,
+        "y": 1325,
+        "w": 699,
+        "h": 642
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 6,
+        "w": 699,
+        "h": 642
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0028": {
+      "frame": {
+        "x": 1418,
+        "y": 1325,
+        "w": 699,
+        "h": 642
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 6,
+        "w": 699,
+        "h": 642
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair Landing0029": {
+      "frame": {
+        "x": 1418,
+        "y": 1325,
+        "w": 699,
+        "h": 642
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 6,
+        "w": 699,
+        "h": 642
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 648
+      }
+    },
+    "GF Dancing Beat Hair blowing0000": {
+      "frame": {
+        "x": 7098,
+        "y": 1325,
+        "w": 701,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 13,
+        "w": 701,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0001": {
+      "frame": {
+        "x": 0,
+        "y": 1978,
+        "w": 703,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 13,
+        "w": 703,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0002": {
+      "frame": {
+        "x": 713,
+        "y": 1978,
+        "w": 748,
+        "h": 628
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 21,
+        "w": 748,
+        "h": 628
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0003": {
+      "frame": {
+        "x": 1471,
+        "y": 1978,
+        "w": 699,
+        "h": 627
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 22,
+        "w": 699,
+        "h": 627
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0004": {
+      "frame": {
+        "x": 2180,
+        "y": 1978,
+        "w": 701,
+        "h": 638
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 11,
+        "w": 701,
+        "h": 638
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0005": {
+      "frame": {
+        "x": 2891,
+        "y": 1978,
+        "w": 701,
+        "h": 638
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 11,
+        "w": 701,
+        "h": 638
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0006": {
+      "frame": {
+        "x": 3602,
+        "y": 1978,
+        "w": 739,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 13,
+        "w": 739,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0007": {
+      "frame": {
+        "x": 4351,
+        "y": 1978,
+        "w": 699,
+        "h": 647
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 2,
+        "w": 699,
+        "h": 647
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0008": {
+      "frame": {
+        "x": 5060,
+        "y": 1978,
+        "w": 728,
+        "h": 639
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 10,
+        "w": 728,
+        "h": 639
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0009": {
+      "frame": {
+        "x": 5798,
+        "y": 1978,
+        "w": 699,
+        "h": 638
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 11,
+        "w": 699,
+        "h": 638
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0010": {
+      "frame": {
+        "x": 6507,
+        "y": 1978,
+        "w": 699,
+        "h": 649
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 0,
+        "w": 699,
+        "h": 649
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0011": {
+      "frame": {
+        "x": 6507,
+        "y": 1978,
+        "w": 699,
+        "h": 649
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 0,
+        "w": 699,
+        "h": 649
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0012": {
+      "frame": {
+        "x": 7216,
+        "y": 1978,
+        "w": 726,
+        "h": 641
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 8,
+        "w": 726,
+        "h": 641
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0013": {
+      "frame": {
+        "x": 0,
+        "y": 2637,
+        "w": 699,
+        "h": 648
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 1,
+        "w": 699,
+        "h": 648
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0014": {
+      "frame": {
+        "x": 709,
+        "y": 2637,
+        "w": 725,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 21,
+        "y": 9,
+        "w": 725,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0015": {
+      "frame": {
+        "x": 1444,
+        "y": 2637,
+        "w": 699,
+        "h": 625
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 24,
+        "w": 699,
+        "h": 625
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0016": {
+      "frame": {
+        "x": 2153,
+        "y": 2637,
+        "w": 703,
+        "h": 634
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 15,
+        "w": 703,
+        "h": 634
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0017": {
+      "frame": {
+        "x": 2866,
+        "y": 2637,
+        "w": 703,
+        "h": 631
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 18,
+        "w": 703,
+        "h": 631
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0018": {
+      "frame": {
+        "x": 3579,
+        "y": 2637,
+        "w": 709,
+        "h": 623
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 37,
+        "y": 26,
+        "w": 709,
+        "h": 623
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0019": {
+      "frame": {
+        "x": 4298,
+        "y": 2637,
+        "w": 699,
+        "h": 634
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 15,
+        "w": 699,
+        "h": 634
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0020": {
+      "frame": {
+        "x": 5007,
+        "y": 2637,
+        "w": 710,
+        "h": 626
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36,
+        "y": 23,
+        "w": 710,
+        "h": 626
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0021": {
+      "frame": {
+        "x": 5727,
+        "y": 2637,
+        "w": 699,
+        "h": 630
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 19,
+        "w": 699,
+        "h": 630
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0022": {
+      "frame": {
+        "x": 6436,
+        "y": 2637,
+        "w": 699,
+        "h": 646
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 3,
+        "w": 699,
+        "h": 646
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0023": {
+      "frame": {
+        "x": 6436,
+        "y": 2637,
+        "w": 699,
+        "h": 646
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 3,
+        "w": 699,
+        "h": 646
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0024": {
+      "frame": {
+        "x": 7145,
+        "y": 2637,
+        "w": 715,
+        "h": 638
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 11,
+        "w": 715,
+        "h": 638
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0025": {
+      "frame": {
+        "x": 0,
+        "y": 3295,
+        "w": 699,
+        "h": 647
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 2,
+        "w": 699,
+        "h": 647
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0026": {
+      "frame": {
+        "x": 709,
+        "y": 3295,
+        "w": 716,
+        "h": 639
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 30,
+        "y": 10,
+        "w": 716,
+        "h": 639
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0027": {
+      "frame": {
+        "x": 1435,
+        "y": 3295,
+        "w": 699,
+        "h": 638
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 11,
+        "w": 699,
+        "h": 638
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0028": {
+      "frame": {
+        "x": 2144,
+        "y": 3295,
+        "w": 699,
+        "h": 646
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 3,
+        "w": 699,
+        "h": 646
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Dancing Beat Hair blowing0029": {
+      "frame": {
+        "x": 2144,
+        "y": 3295,
+        "w": 699,
+        "h": 646
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 3,
+        "w": 699,
+        "h": 646
+      },
+      "sourceSize": {
+        "w": 748,
+        "h": 649
+      }
+    },
+    "GF Down Note0000": {
+      "frame": {
+        "x": 2853,
+        "y": 3295,
+        "w": 699,
+        "h": 631
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 6,
+        "w": 699,
+        "h": 631
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0001": {
+      "frame": {
+        "x": 3562,
+        "y": 3295,
+        "w": 703,
+        "h": 631
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 6,
+        "w": 703,
+        "h": 631
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0002": {
+      "frame": {
+        "x": 4275,
+        "y": 3295,
+        "w": 703,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 703,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0003": {
+      "frame": {
+        "x": 4988,
+        "y": 3295,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0004": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0005": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0006": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0007": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0008": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0009": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0010": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0011": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0012": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0013": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0014": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0015": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0016": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0017": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0018": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Down Note0019": {
+      "frame": {
+        "x": 5697,
+        "y": 3295,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF FEAR 0000": {
+      "frame": {
+        "x": 6406,
+        "y": 3295,
+        "w": 699,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 640
+      }
+    },
+    "GF FEAR 0001": {
+      "frame": {
+        "x": 7115,
+        "y": 3295,
+        "w": 699,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 640
+      }
+    },
+    "GF FEAR 0002": {
+      "frame": {
+        "x": 0,
+        "y": 3952,
+        "w": 699,
+        "h": 638
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2,
+        "w": 699,
+        "h": 638
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 640
+      }
+    },
+    "GF FEAR 0003": {
+      "frame": {
+        "x": 709,
+        "y": 3952,
+        "w": 699,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 640
+      }
+    },
+    "GF Right Note0000": {
+      "frame": {
+        "x": 1418,
+        "y": 3952,
+        "w": 699,
+        "h": 632
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 5,
+        "w": 699,
+        "h": 632
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Right Note0001": {
+      "frame": {
+        "x": 2127,
+        "y": 3952,
+        "w": 703,
+        "h": 632
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 5,
+        "w": 703,
+        "h": 632
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Right Note0002": {
+      "frame": {
+        "x": 2840,
+        "y": 3952,
+        "w": 703,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 703,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Right Note0003": {
+      "frame": {
+        "x": 3553,
+        "y": 3952,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Right Note0004": {
+      "frame": {
+        "x": 4262,
+        "y": 3952,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Right Note0005": {
+      "frame": {
+        "x": 4971,
+        "y": 3952,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Right Note0006": {
+      "frame": {
+        "x": 5680,
+        "y": 3952,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Right Note0007": {
+      "frame": {
+        "x": 5680,
+        "y": 3952,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Right Note0008": {
+      "frame": {
+        "x": 6389,
+        "y": 3952,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Right Note0009": {
+      "frame": {
+        "x": 6389,
+        "y": 3952,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Right Note0010": {
+      "frame": {
+        "x": 6389,
+        "y": 3952,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Right Note0011": {
+      "frame": {
+        "x": 6389,
+        "y": 3952,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Right Note0012": {
+      "frame": {
+        "x": 6389,
+        "y": 3952,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Right Note0013": {
+      "frame": {
+        "x": 6389,
+        "y": 3952,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Right Note0014": {
+      "frame": {
+        "x": 6389,
+        "y": 3952,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 637
+      }
+    },
+    "GF Up Note0000": {
+      "frame": {
+        "x": 7098,
+        "y": 3952,
+        "w": 699,
+        "h": 661
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 661
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 661
+      }
+    },
+    "GF Up Note0001": {
+      "frame": {
+        "x": 0,
+        "y": 4623,
+        "w": 703,
+        "h": 661
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 703,
+        "h": 661
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 661
+      }
+    },
+    "GF Up Note0002": {
+      "frame": {
+        "x": 713,
+        "y": 4623,
+        "w": 703,
+        "h": 661
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 703,
+        "h": 661
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 661
+      }
+    },
+    "GF Up Note0003": {
+      "frame": {
+        "x": 1426,
+        "y": 4623,
+        "w": 699,
+        "h": 661
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 661
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 661
+      }
+    },
+    "GF Up Note0004": {
+      "frame": {
+        "x": 2135,
+        "y": 4623,
+        "w": 699,
+        "h": 661
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 661
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 661
+      }
+    },
+    "GF Up Note0005": {
+      "frame": {
+        "x": 2135,
+        "y": 4623,
+        "w": 699,
+        "h": 661
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 661
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 661
+      }
+    },
+    "GF Up Note0006": {
+      "frame": {
+        "x": 2135,
+        "y": 4623,
+        "w": 699,
+        "h": 661
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 661
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 661
+      }
+    },
+    "GF left note0000": {
+      "frame": {
+        "x": 2844,
+        "y": 4623,
+        "w": 699,
+        "h": 633
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 5,
+        "w": 699,
+        "h": 633
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "GF left note0001": {
+      "frame": {
+        "x": 3553,
+        "y": 4623,
+        "w": 703,
+        "h": 631
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 7,
+        "w": 703,
+        "h": 631
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "GF left note0002": {
+      "frame": {
+        "x": 4266,
+        "y": 4623,
+        "w": 703,
+        "h": 638
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 703,
+        "h": 638
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "GF left note0003": {
+      "frame": {
+        "x": 4979,
+        "y": 4623,
+        "w": 699,
+        "h": 638
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 638
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "GF left note0004": {
+      "frame": {
+        "x": 5688,
+        "y": 4623,
+        "w": 699,
+        "h": 638
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 638
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "GF left note0005": {
+      "frame": {
+        "x": 6397,
+        "y": 4623,
+        "w": 699,
+        "h": 638
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 699,
+        "h": 638
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "GF left note0006": {
+      "frame": {
+        "x": 7106,
+        "y": 4623,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "GF left note0007": {
+      "frame": {
+        "x": 7106,
+        "y": 4623,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "GF left note0008": {
+      "frame": {
+        "x": 0,
+        "y": 5294,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "GF left note0009": {
+      "frame": {
+        "x": 0,
+        "y": 5294,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "GF left note0010": {
+      "frame": {
+        "x": 0,
+        "y": 5294,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "GF left note0011": {
+      "frame": {
+        "x": 0,
+        "y": 5294,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "GF left note0012": {
+      "frame": {
+        "x": 0,
+        "y": 5294,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "GF left note0013": {
+      "frame": {
+        "x": 0,
+        "y": 5294,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "GF left note0014": {
+      "frame": {
+        "x": 0,
+        "y": 5294,
+        "w": 699,
+        "h": 637
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1,
+        "w": 699,
+        "h": 637
+      },
+      "sourceSize": {
+        "w": 703,
+        "h": 638
+      }
+    },
+    "gf sad0000": {
+      "frame": {
+        "x": 709,
+        "y": 5294,
+        "w": 699,
+        "h": 633
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3,
+        "w": 699,
+        "h": 633
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0001": {
+      "frame": {
+        "x": 709,
+        "y": 5294,
+        "w": 699,
+        "h": 633
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3,
+        "w": 699,
+        "h": 633
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0002": {
+      "frame": {
+        "x": 1418,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0003": {
+      "frame": {
+        "x": 1418,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0004": {
+      "frame": {
+        "x": 2127,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0005": {
+      "frame": {
+        "x": 2127,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0006": {
+      "frame": {
+        "x": 2836,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0007": {
+      "frame": {
+        "x": 2836,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0008": {
+      "frame": {
+        "x": 3545,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0009": {
+      "frame": {
+        "x": 3545,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0010": {
+      "frame": {
+        "x": 1418,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0011": {
+      "frame": {
+        "x": 1418,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0012": {
+      "frame": {
+        "x": 2127,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0013": {
+      "frame": {
+        "x": 2127,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0014": {
+      "frame": {
+        "x": 2836,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0015": {
+      "frame": {
+        "x": 2836,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0016": {
+      "frame": {
+        "x": 3545,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    },
+    "gf sad0017": {
+      "frame": {
+        "x": 3545,
+        "y": 5294,
+        "w": 699,
+        "h": 636
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 636
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 636
+      }
+    }
+  },
+  "meta": {
+    "app": "Adobe Animate XML to Phaser JSON Converter",
+    "version": "1.0.1",
+    "image": "GF_assets.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 2048
+    },
+    "scale": "1"
+  }
+}
