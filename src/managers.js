@@ -103,6 +103,7 @@ export class SoundManager {
     constructor(scene) {
         this.scene = scene;
         this.bgm = null;
+        this.voices = {};
     }
 
     playBGM(key,volume=1) {
@@ -111,6 +112,37 @@ export class SoundManager {
         this.bgm = this.scene.sound.add(key, { loop: true });
         this.bgm.setVolume(volume);
         this.bgm.play();
+    }
+
+    playSong(instKey,voicesKey = {},volume = 1) {
+        this.stopSong();
+
+        this.bgm = this.scene.sound.add(instKey,{loop: false,volume});
+
+        this.voices = {};
+        this.voices.player = this.scene.sound.add(voicesKey?.player,{loop:false,volume});
+        if (Object.hasOwn(voicesKey,"opponent")) this.voices.opponent = this.scene.sound.add(voicesKey?.opponent,{loop:false,volume});
+        this.bgm.play();
+        this.voices.player?.play();
+        this.voices.opponent?.play();
+    }
+
+    setVoicesVolume(volume) {
+        if (this.voices.player) this.voices.player.setVolume(volume);
+    }
+
+    stopSong() {
+        if (this.bgm) {
+            this.bgm.stop();
+            this.bgm = null;
+        }
+        if (this.voices.player) {
+            this.voices.player.stop();
+        }
+        if (this.voices.opponent) {
+            this.voices.opponent.stop();
+        }
+        this.voices = {};
     }
 
     playSE(key,volume=1) {
