@@ -962,7 +962,7 @@ export class FreeplayScene extends FNFScene {
 
                         songData.filePath = `mods/${modName}`;
                         songData.assetsExist = await newAssetsExist(songData.filePath,requiredAssets);
-                        songData.name = song[0]..replaceAll(" ","-").toLowerCase();
+                        songData.name = song[0].replaceAll(" ","-").toLowerCase();
                         songData.color = song[2];
                         songData.difficulties = weekDetail.difficulties || "Easy, Normal, Hard";
 
@@ -1893,7 +1893,7 @@ export class PlayScene extends FNFScene {
                     case -1:
                         this.soundManager.playBGM("Inst");
                         if (this.cache.audio.exists("Voices")) {
-                            
+
                         }
                 }
 

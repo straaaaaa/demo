@@ -104,10 +104,11 @@ export class SoundManager {
         this.scene = scene;
         this.bgm = null;
         this.voices = {};
+        this._lastSyncCheck = 0;
     }
 
     playBGM(key,volume=1) {
-        if (this.bgm) this.bgm.stop();
+        this.stopSong();
 
         this.bgm = this.scene.sound.add(key, { loop: true });
         this.bgm.setVolume(volume);
@@ -120,15 +121,51 @@ export class SoundManager {
         this.bgm = this.scene.sound.add(instKey,{loop: false,volume});
 
         this.voices = {};
-        this.voices.player = this.scene.sound.add(voicesKey?.player,{loop:false,volume});
-        if (Object.hasOwn(voicesKey,"opponent")) this.voices.opponent = this.scene.sound.add(voicesKey?.opponent,{loop:false,volume});
+        if (voicesKey?.player && this.scene.cache.audio.exists(voicesKey.player)) this.voices.player = this.scene.sound.add(voicesKey.player,{loop:false,volume});
+        if (voicesKey?.opponent && this.scene.cache.audio.exists(voicesKey.opponent)) this.voices.opponent = this.scene.sound.add(voicesKey.opponent,{loop:false,volume});
         this.bgm.play();
         this.voices.player?.play();
         this.voices.opponent?.play();
     }
 
-    setVoicesVolume(volume) {
-        if (this.voices.player) this.voices.player.setVolume(volume);
+    setVoicesVolume(volume,target = "player") {
+        this.voices?.[target]?.setVolume(volume);
+    }
+
+    getTime() {
+        return this.bgm.seek * 1000;
+    }
+
+    seek(ms) {
+        const sec = ms / 1000;
+        if (this.bgm) this.bgm.seek = sec;
+        if (this.voices.player) this.voices.player.seek = sec;
+        if (this.voices.opponent) this.voices.opponent.seek = sec;
+    }
+
+    update() {
+        if (!this.bgm ||!this.voices.player) return;
+
+        const now = performance.now();
+        if (now - this._lastSyncCheck < 500) return;
+        this._lastSyncCheck = now;
+
+        const instTime = this.bgm.seek * 1000;
+
+        for (const vocal of Object.entries(this.voices)) {
+            const vocalTime = vocal.seek * 1000;
+            const diff = vocalTime - instTime;
+            const absDiff = Math.abs(diff)
+
+            if (absDiff < 20) return;
+
+            if (absDiff > 60) {
+                vocal.seek = this.bgm.seek;
+                return
+            }
+
+            this.vocal.seek -= diff / 1000 * 0.5
+        }
     }
 
     stopSong() {
@@ -136,13 +173,25 @@ export class SoundManager {
             this.bgm.stop();
             this.bgm = null;
         }
-        if (this.voices.player) {
-            this.voices.player.stop();
-        }
-        if (this.voices.opponent) {
-            this.voices.opponent.stop();
-        }
+        this.voices?.player?.stop();
+        this.voices?.opponent?.stop();
         this.voices = {};
+    }
+
+    pauseSong() {
+        if (this.bgm) {
+            this.bgm.pause();
+        }
+        this.voices?.player?.pause();
+        this.voices?.opponent?.pause();
+    }
+
+    resumeSong() {
+        if (this.bgm) {
+            this.bgm.resume();
+        }
+        this.voices?.player?.resume();
+        this.voices?.opponent?.resume();
     }
 
     playSE(key,volume=1) {
@@ -160,5 +209,6 @@ export class SoundManager {
     stopAll() {
         this.scene.sound.stopAll();
         this.bgm = null;
+        this.voices = {};
     }
 }
