@@ -65,3 +65,61 @@ export async function newAssetsExist(basePath,files) {
 
     return Object.fromEntries(results);
 }
+
+export function normalizePsychChart(song) {
+    const result = {
+        bpmSegments: [],
+        notes: [],
+        events: []
+    }
+
+    let currentBPM = psychSong.bpm;
+    let stepCrochet = 60000 / (currentBPM * 4);
+    
+    let curTime = 0;
+
+    // 初期 BPM
+    result.bpmSegments.push({
+        step: 0,
+        bpm: currentBPM
+    });
+
+    for (const section of psychSong.notes) {
+        // BPM 変更
+        if (section.changeBPM && section.bpm !== currentBPM) {
+            currentBPM = section.bpm;
+            stepCrochet = 60000 / (currentBPM * 4);
+
+            result.bpmSegments.push({
+                time: curTime,
+                bpm: currentBPM
+            });
+
+            result.events.push({
+                time: curTime,
+                type: "addChangeBPM",
+                value: currentBPM
+            });
+        }
+
+        const mustHit = section.mustHitSection;
+
+        for (const note of section.sectionNotes) {
+            const [strumTime, rawLane, sustainMs] = note;
+
+            const lane = rawLane % 4;
+            const isOpponent = rawLane >= 4;
+            const finalMustHit = mustHit ? !isOpponent : isOpponent;
+
+            result.notes.push({
+                time: strumTime,
+                lane: lane,
+                mustHit: finalMustHit,
+                sustainTime: sustainMs
+            });
+        }
+        curTime += stepCrochet * 16;
+    }
+
+    return result;
+}

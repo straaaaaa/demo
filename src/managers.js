@@ -133,7 +133,7 @@ export class SoundManager {
     }
 
     getTime() {
-        return this.bgm.seek * 1000;
+        return this.bgm?.seek * 1000;
     }
 
     seek(ms) {
@@ -152,19 +152,19 @@ export class SoundManager {
 
         const instTime = this.bgm.seek * 1000;
 
-        for (const vocal of Object.entries(this.voices)) {
+        for (const vocal of Object.values(this.voices)) {
             const vocalTime = vocal.seek * 1000;
             const diff = vocalTime - instTime;
             const absDiff = Math.abs(diff)
 
-            if (absDiff < 20) return;
+            if (absDiff < 20) continue;
 
             if (absDiff > 60) {
                 vocal.seek = this.bgm.seek;
-                return
+                continue;
             }
 
-            this.vocal.seek -= diff / 1000 * 0.5
+            vocal.seek -= diff / 1000 * 0.5
         }
     }
 

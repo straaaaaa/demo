@@ -1652,6 +1652,7 @@ export class PlayScene extends FNFScene {
         }
 
         this.createCharacters(CharactersAndStage);
+        this.songStarted = false;
 
         this.startCountdown(songInfo);
     }
@@ -1891,16 +1892,28 @@ export class PlayScene extends FNFScene {
                         })
                         break;
                     case -1:
-                        this.soundManager.playBGM("Inst");
-                        if (this.cache.audio.exists("Voices")) {
-
+                        const voicesKeys = {};
+                        if (this.cache.audio.exists("Voices-player")) {
+                            voicesKeys.player = "Voices-player"
+                        if (this.cache.audio.exists("Voices-opponent")) {
+                            voicesKeys.opponent = "Voices-opponent"
                         }
+                        } else {
+                            voicesKeys.player = "Voices";
+                        }
+                        this.soundManager.playSong("Inst",voicesKeys);
+
+                        this.songStarted = true;
                 }
 
                 count --;
             },
             callbackScope: this,
-            repeat: 3
+            repeat: 4
         })
+    }
+
+    onUpdate(time,delta) {
+        
     }
 }
