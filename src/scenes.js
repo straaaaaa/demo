@@ -1736,7 +1736,7 @@ export class PlayScene extends FNFScene {
 
         for (const [fileName, folder] of requiredAssets) {
             const key = fileName.replace(/\.[^/.]+$/, "");
-            const exist = this.data.assetsExist[fileName];
+            const exist = this.data.assetsExist[`${folder.slice(1)}/${fileName}`];
             const targetRoot = exist ? basePath : defaultPath;
             const fullPath = `${targetRoot}${folder}/${fileName}`;
 
@@ -1744,7 +1744,7 @@ export class PlayScene extends FNFScene {
                 if (this.textures.exists(key)) this.textures.remove(key);
                 if (atlasList.includes(fileName)) {
                     const jsonName = fileName.replace('.png', '.json');
-                    const jsonRoot = this.data.assetsExist[jsonName] ? basePath : defaultPath;
+                    const jsonRoot = this.data.assetsExist[`${folder.slice(1)}/${jsonName}`] ? basePath : defaultPath;
                     this.load.atlas(key, fullPath, `${jsonRoot}${folder}/${jsonName}`);
                 } else {
                     this.load.image(key, fullPath);
