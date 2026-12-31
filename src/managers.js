@@ -227,15 +227,19 @@ export class Conductor {
         this.curStep = 0;
         this.curBeat = 0;
 
-        this.lastStep = -1;
-        this.lastBeat = -1;
+        this.lastStep = -Infinity;
+        this.lastBeat = -Infinity;
 
         this.step = false;
         this.beat = false;
     }
 
-    update() {
-        this.songPosition = this.audio.getTime();
+    update(customTime = null) {
+        if (customTime) {
+            this.songPosition = customTime;
+        } else {
+            this.songPosition = this.audio.getTime();
+        }        
 
         this.step = false;
         this.beat = false;
@@ -280,8 +284,8 @@ export class Conductor {
         this.curStep = 0;
         this.curBeat = 0;
 
-        this.lastStep = -1;
-        this.lastBeat = -1;
+        this.lastStep = -Infinity;
+        this.lastBeat = -Infinity;
 
         this.step = false;
         this.beat = false;

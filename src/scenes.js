@@ -1593,6 +1593,7 @@ export class PlayScene extends FNFScene {
     }
 
     async onCreate() {
+        this.ready = false;
         const rawChart = this.cache.json.get("chartData");
         
         const songInfo = (rawChart && typeof rawChart.song === "object") ? rawChart.song : rawChart;
@@ -1659,6 +1660,8 @@ export class PlayScene extends FNFScene {
         this.songStarted = false;
 
         this.startCountdown(songInfo);
+
+        this.ready = true;
     }
 
     async findAssetPath(subPath) {
@@ -1851,11 +1854,13 @@ export class PlayScene extends FNFScene {
     startCountdown(songInfo) {
         this.cameras.main.fadeIn(500, 0, 0, 0);
 
-        const BI = 60 / this.chartData.bpm * 1000;
+        this.crochet = (60 / this.conductor.curBPM) * 1000;
+        this.songTime = -crochet * 4;
+        this.songStarted = false;
 
-        let count = 3;
+        this.countDownCount = 0;
 
-        this.time.addEvent({
+        /*this.time.addEvent({
             delay: BI,
             callback: ()=> {
                 switch (count) {
@@ -1914,11 +1919,70 @@ export class PlayScene extends FNFScene {
             },
             callbackScope: this,
             repeat: 4
-        })
+        })*/
     }
 
     onUpdate(time,delta) {
-        this.soundManager.update();
-        this.conductor.update();
+        if (!this.songStarted && this.ready) {
+            this.songTime += delta;
+            this.conductor.update(this.songTime);
+        } else {
+            this.soundManager.update();
+            this.conductor.update();
+        }
+
+        if (this.conductor.beat) {
+            switch(this.conductor.curBeat) {
+                case -4:
+                    this.soundManager.playSE("intro3");
+                    break;
+                case -3:
+                    this.soundManager.playSE("intro2");
+                    const img1 = this.add.image(640,360,"ready").setDepth(5000);
+                    this.tweens.add({
+                        targets: img1,
+                        alpha: 0,
+                        duration: this.crochet,
+                        ease: "Linear",
+                        onComplete: () => img1.destroy()
+                    })
+                    break;
+                case -2:
+                    this.soundManager.playSE("intro1");
+                    const img2 = this.add.image(640,360,"set").setDepth(5000);
+                    this.tweens.add({
+                        targets: img2,
+                        alpha: 0,
+                        duration: this.crochet,
+                        ease: "Linear",
+                        onComplete: () => img2.destroy()
+                    })
+                    break;
+                case -1:
+                    this.soundManager.playSE("introGo");
+                    const img3 = this.add.image(640,360,"go").setDepth(5000);
+                    this.tweens.add({
+                        targets: img3,
+                        alpha: 0,
+                        duration: this.crochet,
+                        ease: "Linear",
+                        onComplete: () => img3.destroy()
+                    })
+                    break;
+                case 0:
+                    const voicesKeys = {};
+                    if (this.cache.audio.exists("Voices-Player")) {
+                        voicesKeys.player = "Voices-Player"
+                        if (this.cache.audio.exists("Voices-Opponent")) {
+                        voicesKeys.opponent = "Voices-Opponent"
+                    }
+                    } else {
+                        voicesKeys.player = "Voices";
+                    }
+                    this.soundManager.playSong("Inst",voicesKeys);
+
+                    this.songStarted = true;
+            }
+        }
     }
 }
