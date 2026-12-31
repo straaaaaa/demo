@@ -931,38 +931,39 @@ export class FreeplayScene extends FNFScene {
                         Voices.ogg   or   Voices-Opponent.ogg / Voices-Player.ogg
                         */
 
+                        songData.filePath = `mods/${modName}`;
+                        songData.name = song[0].replaceAll(" ","-").toLowerCase();
+
                         const requiredAssets = [
-                            "HURTNOTE_assets.png",
-                            "HURTNOTE_assets.xml",
-                            "HURTnoteSplashes.png",
-                            "HURTnoteSplashes.xml",
-                            "NOTE_assets.png",
-                            "NOTE_assets.xml",
-                            "bad.png",
-                            "combo.png",
-                            "go.png",
-                            "good.png",
-                            "healthBar.png",
-                            "noteSplashes.png",
-                            "noteSplashes.xml",
-                            "ready.png",
-                            "set.png",
-                            "shit.png",
-                            "sick.png",
-                            "fnf_loss_sfx.ogg",
-                            "intro1.ogg",
-                            "intro2.ogg",
-                            "intro3.ogg",
-                            "introGo.ogg",
-                            "Inst.ogg",
-                            "Voices.ogg",
-                            "Voices-Opponent.ogg",
-                            "Voices-Player.ogg"
+                            "images/HURTNOTE_assets.png",
+                            "images/HURTNOTE_assets.json",
+                            "images/HURTnoteSplashes.png",
+                            "images/HURTnoteSplashes.json",
+                            "images/NOTE_assets.png",
+                            "images/NOTE_assets.json",
+                            "images/bad.png",
+                            "images/combo.png",
+                            "images/go.png",
+                            "images/good.png",
+                            "images/healthBar.png",
+                            "images/noteSplashes.png",
+                            "images/noteSplashes.json",
+                            "images/ready.png",
+                            "images/set.png",
+                            "images/shit.png",
+                            "images/sick.png",
+                            "sounds/fnf_loss_sfx.ogg",
+                            "sounds/intro1.ogg",
+                            "sounds/intro2.ogg",
+                            "sounds/intro3.ogg",
+                            "sounds/introGo.ogg",
+                            `songs/${songData.name}/Inst.ogg`,
+                            `songs/${songData.name}/Voices.ogg`,
+                            `songs/${songData.name}/Voices-Opponent.ogg`,
+                            `songs/${songData.name}/Voices-Player.ogg`
                         ];
 
-                        songData.filePath = `mods/${modName}`;
                         songData.assetsExist = await newAssetsExist(songData.filePath,requiredAssets);
-                        songData.name = song[0].replaceAll(" ","-").toLowerCase();
                         songData.color = song[2];
                         songData.difficulties = weekDetail.difficulties || "Easy, Normal, Hard";
 
@@ -1580,13 +1581,13 @@ export class PlayScene extends FNFScene {
 
         this.load.audio("Inst", `${basePath}/songs/${songName}/Inst.ogg`);
 
-        if (this.data.assetsExist["Voices.ogg"]) {
+        if (this.data.assetsExist[`songs/${songName}/Voices.ogg`]) {
             this.load.audio("Voices", `${basePath}/songs/${songName}/Voices.ogg`);
         } else {
-            if (this.data.assetsExist["Voices-Player.ogg"]) {
+            if (this.data.assetsExist[`songs/${songName}/Voices.ogg`]) {
                 this.load.audio("Voices-Player", `${basePath}/songs/${songName}/Voices-Player.ogg`);
             }
-            if (this.data.assetsExist["Voices-Opponent.ogg"]) {
+            if (this.data.assetsExist[`songs/${songName}/Voices.ogg`]) {
                 this.load.audio("Voices-Opponent", `${basePath}/songs/${songName}/Voices-Opponent.ogg`);
             }
         }
@@ -1742,9 +1743,9 @@ export class PlayScene extends FNFScene {
             if (fileName.endsWith('.png')) {
                 if (this.textures.exists(key)) this.textures.remove(key);
                 if (atlasList.includes(fileName)) {
-                    const xmlName = fileName.replace('.png', '.xml');
-                    const xmlRoot = this.data.assetsExist[xmlName] ? basePath : defaultPath;
-                    this.load.atlasXML(key, fullPath, `${xmlRoot}${folder}/${xmlName}`);
+                    const jsonName = fileName.replace('.png', '.json');
+                    const jsonRoot = this.data.assetsExist[jsonName] ? basePath : defaultPath;
+                    this.load.atlas(key, fullPath, `${jsonRoot}${folder}/${jsonName}`);
                 } else {
                     this.load.image(key, fullPath);
                 }
