@@ -1,7 +1,7 @@
 import {SaveManager} from "./storage.js";
 import {PhantommuffText} from "./basicObjects.js";
-import {MenuCursor,InputManager,SoundManager} from "./managers.js";
-import {loadAndGetJson,waitUntilLoaded,checkFileExists,newAssetsExist} from './loaderUtils.js';
+import {MenuCursor,InputManager,SoundManager,Conductor,EventBus,Timeline} from "./managers.js";
+import {loadAndGetJson,waitUntilLoaded,checkFileExists,newAssetsExist,BPMSegment,normalizeChart} from './loaderUtils.js';
 
 export class BootScene extends Phaser.Scene {
     constructor() {
@@ -1604,6 +1604,10 @@ export class PlayScene extends FNFScene {
 
         this.chartData = songInfo;
 
+        this.normalizeChart = normalizeChart(this.chartData);
+        this.conductor = new Conductor(this.soundManager);
+        this.conductor.setChangeBPM(this.normalizeChart.bpmSegments);
+
         const displaySongName = (typeof songInfo.song === "string") ? songInfo.song : (songInfo.songName || this.data.name);
 
         const player1 = songInfo.player1 || "bf";
@@ -1682,7 +1686,7 @@ export class PlayScene extends FNFScene {
                 }
             }
         } else {
-            const path = await this.findAssetPath(`images/${name}.png`);
+            const path = await this.findAssetPath(`images/${stageName}.png`);
             this.load.image(stageName,path)
         }
     }
@@ -1895,7 +1899,7 @@ export class PlayScene extends FNFScene {
                         const voicesKeys = {};
                         if (this.cache.audio.exists("Voices-Player")) {
                             voicesKeys.player = "Voices-Player"
-                        if (this.cache.audio.exists("Voices-Opponent")) {
+                            if (this.cache.audio.exists("Voices-Opponent")) {
                             voicesKeys.opponent = "Voices-Opponent"
                         }
                         } else {
@@ -1914,6 +1918,7 @@ export class PlayScene extends FNFScene {
     }
 
     onUpdate(time,delta) {
-
+        this.soundManager.update();
+        this.conductor.update();
     }
 }

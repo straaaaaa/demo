@@ -133,7 +133,7 @@ export class SoundManager {
     }
 
     getTime() {
-        return this.bgm?.seek * 1000;
+        return this.bgm ? this.bgm.seek * 1000 : 0;
     }
 
     seek(ms) {
@@ -210,5 +210,133 @@ export class SoundManager {
         this.scene.sound.stopAll();
         this.bgm = null;
         this.voices = {};
+    }
+}
+
+export class Conductor {
+    constructor(audioSystem) {
+        this.audio = audioSystem;
+        this.songPosition = 0;
+
+        this.segments = [];
+        this.segmentIndex = 0;
+
+        this.curBPM = 100;
+        this.stepCrochet = 60000/(100*4);
+
+        this.curStep = 0;
+        this.curBeat = 0;
+
+        this.lastStep = -1;
+        this.lastBeat = -1;
+
+        this.step = false;
+        this.beat = false;
+    }
+
+    update() {
+        this.songPosition = this.audio.getTime();
+
+        this.step = false;
+        this.beat = false;
+
+        while (
+            this.segmentIndex + 1 < this.segments.length &&
+            this.songPosition >= this.segments[this.segmentIndex + 1].startTime
+        ) {
+            this.segmentIndex++;
+        }
+
+        const seg = this.segments[this.segmentIndex];
+
+        if (!seg) return;
+
+        this.curBPM = seg.bpm;
+        this.stepCrochet = seg.stepCrochet;
+
+        this.curStep = seg.timeToStep(this.songPosition);
+        this.curBeat = Math.floor(this.curStep / 4);
+
+        if (this.curStep > this.lastStep) this.step = true;
+        if (this.curBeat > this.lastBeat) this.beat = true;
+
+        this.lastStep = this.curStep;
+        this.lastBeat = this.curBeat;
+    }
+
+    setChangeBPM(segments) {
+        this.reset();
+        this.segments = segments;
+        
+        if (segments[0]) {
+            this.curBPM = segments[0].bpm;
+            this.stepCrochet = segments[0].stepCrochet;
+        }
+    }
+
+    reset() {
+        this.songPosition = 0;
+        this.segmentIndex = 0;
+        this.curStep = 0;
+        this.curBeat = 0;
+
+        this.lastStep = -1;
+        this.lastBeat = -1;
+
+        this.step = false;
+        this.beat = false;
+    }
+}
+
+export class EventBus {
+    constructor() {
+        this.listeners = {}
+    }
+
+    on(type, fn) {
+        (this.listeners[type] ??= []).push(fn)
+    }
+
+    emit(type, payload) {
+        for (const fn of this.listeners[type] ?? []) {
+            fn(payload)
+        }
+    }
+}
+
+export class Timeline {
+    constructor(conductor, bus) {
+        this.conductor = conductor;
+        this.bus = bus;
+        
+        this.events = [];
+        this.index = 0;
+  }
+
+  addEvent(time, type, value) {
+      this.events.push({
+          time: time,
+          type: type,
+          value: value
+      });
+      
+      this.events.sort((a, b) => a.time - b.time);
+  }
+
+    update() {
+        const songTime = this.conductor.songPosition;
+        while (
+            this.index < this.events.length &&
+            this.events[this.index].time <= songTime
+        ) {
+            const e = this.events[this.index];
+            
+            this.bus.emit(e.type, e.value);
+            this.index++;
+        }
+    }
+
+    reset() {
+        this.index = 0;
     }
 }
