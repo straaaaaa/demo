@@ -1859,67 +1859,6 @@ export class PlayScene extends FNFScene {
         this.songStarted = false;
 
         this.countDownCount = 0;
-
-        /*this.time.addEvent({
-            delay: BI,
-            callback: ()=> {
-                switch (count) {
-                    case 3:
-                        this.soundManager.playSE("intro3");
-                        break;
-                    case 2:
-                        this.soundManager.playSE("intro2");
-                        const img1 = this.add.image(640,360,"ready").setDepth(5000);
-                        this.tweens.add({
-                            targets: img1,
-                            alpha: 0,
-                            duration: BI,
-                            ease: "Linear",
-                            onComplete: () => img1.destroy()
-                        })
-                        break;
-                    case 1:
-                        this.soundManager.playSE("intro1");
-                        const img2 = this.add.image(640,360,"set").setDepth(5000);
-                        this.tweens.add({
-                            targets: img2,
-                            alpha: 0,
-                            duration: BI,
-                            ease: "Linear",
-                            onComplete: () => img2.destroy()
-                        })
-                        break;
-                    case 0:
-                        this.soundManager.playSE("introGo");
-                        const img3 = this.add.image(640,360,"go").setDepth(5000);
-                        this.tweens.add({
-                            targets: img3,
-                            alpha: 0,
-                            duration: BI,
-                            ease: "Linear",
-                            onComplete: () => img3.destroy()
-                        })
-                        break;
-                    case -1:
-                        const voicesKeys = {};
-                        if (this.cache.audio.exists("Voices-Player")) {
-                            voicesKeys.player = "Voices-Player"
-                            if (this.cache.audio.exists("Voices-Opponent")) {
-                            voicesKeys.opponent = "Voices-Opponent"
-                        }
-                        } else {
-                            voicesKeys.player = "Voices";
-                        }
-                        this.soundManager.playSong("Inst",voicesKeys);
-
-                        this.songStarted = true;
-                }
-
-                count --;
-            },
-            callbackScope: this,
-            repeat: 4
-        })*/
     }
 
     onUpdate(time,delta) {
@@ -1972,8 +1911,9 @@ export class PlayScene extends FNFScene {
                 case 0:
                     const voicesKeys = {};
                     if (this.cache.audio.exists("Voices-Player")) {
+                        alert("yeah");
                         voicesKeys.player = "Voices-Player"
-                        if (this.cache.audio.exists("Voices-Opponent")) {
+                    if (this.cache.audio.exists("Voices-Opponent")) {
                         voicesKeys.opponent = "Voices-Opponent"
                     }
                     } else {
@@ -1983,6 +1923,8 @@ export class PlayScene extends FNFScene {
 
                     this.songStarted = true;
             }
+
+            
         }
     }
 }
