@@ -1,0 +1,255 @@
+﻿{
+  "frames": {
+    "blue hold end0000": {
+      "frame": {
+        "x": 5,
+        "y": 5,
+        "w": 50,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 64
+      }
+    },
+    "blue hold piece0000": {
+      "frame": {
+        "x": 60,
+        "y": 5,
+        "w": 50,
+        "h": 44
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 44
+      }
+    },
+    "blue0000": {
+      "frame": {
+        "x": 115,
+        "y": 5,
+        "w": 157,
+        "h": 154
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 157,
+        "h": 154
+      },
+      "sourceSize": {
+        "w": 157,
+        "h": 154
+      }
+    },
+    "green hold end0000": {
+      "frame": {
+        "x": 5,
+        "y": 5,
+        "w": 50,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 64
+      }
+    },
+    "green hold piece0000": {
+      "frame": {
+        "x": 60,
+        "y": 5,
+        "w": 50,
+        "h": 44
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 44
+      }
+    },
+    "green0000": {
+      "frame": {
+        "x": 277,
+        "y": 5,
+        "w": 157,
+        "h": 154
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 157,
+        "h": 154
+      },
+      "sourceSize": {
+        "w": 157,
+        "h": 154
+      }
+    },
+    "purple0000": {
+      "frame": {
+        "x": 5,
+        "y": 164,
+        "w": 154,
+        "h": 157
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 154,
+        "h": 157
+      },
+      "sourceSize": {
+        "w": 154,
+        "h": 157
+      }
+    },
+    "pruple end hold0000": {
+      "frame": {
+        "x": 5,
+        "y": 5,
+        "w": 50,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 64
+      }
+    },
+    "purple hold piece0000": {
+      "frame": {
+        "x": 60,
+        "y": 5,
+        "w": 50,
+        "h": 44
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 44
+      }
+    },
+    "red hold end0000": {
+      "frame": {
+        "x": 5,
+        "y": 5,
+        "w": 50,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 64
+      }
+    },
+    "red hold piece0000": {
+      "frame": {
+        "x": 60,
+        "y": 5,
+        "w": 50,
+        "h": 44
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 44
+      }
+    },
+    "red0000": {
+      "frame": {
+        "x": 164,
+        "y": 164,
+        "w": 154,
+        "h": 157
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 154,
+        "h": 157
+      },
+      "sourceSize": {
+        "w": 154,
+        "h": 157
+      }
+    }
+  },
+  "meta": {
+    "app": "Adobe Animate XML to Phaser JSON Converter",
+    "version": "1.0.1",
+    "image": "HURTNOTE_assets.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 2048
+    },
+    "scale": "1"
+  }
+}
