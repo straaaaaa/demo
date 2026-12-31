@@ -1865,6 +1865,12 @@ export class PlayScene extends FNFScene {
             this.player2.baseY = this.gf.baseY;
         }
 
+        this.camHUD = this.cameras.add(0, 0, 1280, 720);
+        this.camHUD.ignore(this.children.list);
+
+        this.hudGroup = this.add.container(0,0);
+        this.cameras.main.ignore(this.hudGroup);
+
         this.characters = [this.gf,this.player2,this.player1];
 
         const camTargetX = this.player2.x + (this.player2.displayWidth / 2) + 150;
@@ -1902,6 +1908,7 @@ export class PlayScene extends FNFScene {
                     case -3:
                         this.soundManager.playSE("intro2");
                         const img1 = this.add.image(640,360,"ready").setDepth(5000);
+                        this.hudGroup.add(img1);
                         this.tweens.add({
                             targets: img1,
                             alpha: 0,
@@ -1913,6 +1920,7 @@ export class PlayScene extends FNFScene {
                     case -2:
                         this.soundManager.playSE("intro1");
                         const img2 = this.add.image(640,360,"set").setDepth(5000);
+                        this.hudGroup.add(img2);
                         this.tweens.add({
                             targets: img2,
                             alpha: 0,
@@ -1924,6 +1932,7 @@ export class PlayScene extends FNFScene {
                     case -1:
                         this.soundManager.playSE("introGo");
                         const img3 = this.add.image(640,360,"go").setDepth(5000);
+                        this.hudGroup.add(img3);
                         this.tweens.add({
                             targets: img3,
                             alpha: 0,
