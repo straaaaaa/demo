@@ -1893,10 +1893,10 @@ export class PlayScene extends FNFScene {
                         break;
                     case -1:
                         const voicesKeys = {};
-                        if (this.cache.audio.exists("Voices-player")) {
-                            voicesKeys.player = "Voices-player"
-                        if (this.cache.audio.exists("Voices-opponent")) {
-                            voicesKeys.opponent = "Voices-opponent"
+                        if (this.cache.audio.exists("Voices-Player")) {
+                            voicesKeys.player = "Voices-Player"
+                        if (this.cache.audio.exists("Voices-Opponent")) {
+                            voicesKeys.opponent = "Voices-Opponent"
                         }
                         } else {
                             voicesKeys.player = "Voices";
@@ -1914,6 +1914,6 @@ export class PlayScene extends FNFScene {
     }
 
     onUpdate(time,delta) {
-        
+
     }
 }
