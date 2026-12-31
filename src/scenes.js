@@ -1839,7 +1839,7 @@ export class PlayScene extends FNFScene {
 
                 if (this.anims.exists(`${charName}_idle`)) {
                     sprite.playAnim("idle");
-                    sprite.beat = true;
+                    sprite.beat = false;
                 } else if (this.anims.exists(`${charName}_danceLeft`)) {
                     sprite.playAnim("danceLeft");
                     sprite.hasDance = true;
