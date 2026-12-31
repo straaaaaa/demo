@@ -1788,11 +1788,17 @@ export class PlayScene extends FNFScene {
 
                 const offsetX = charJson.position ? charJson.position[0] : 0;
                 const offsetY = charJson.position ? charJson.position[1] : 0;
-                sprite.setPosition(stagePos[0] + offsetX, stagePos[1] + offsetY);
+                sprite.baseX = stagePos[0] + offsetX;
+                sprite.baseY = stagePos[1] + offsetY
+                sprite.setPosition(sprite.baseX,sprite.baseY);
+                sprite.charName = charName;
+                sprite.dataJson = charJson;
 
                 let flipX = Boolean(charJson.flip_x);
                 if (isPlayer) flipX = !flipX;
                 sprite.setFlipX(flipX);
+
+                sprite.offsets = {};
 
                 if (Array.isArray(charJson.animations)) {
                     charJson.animations.forEach(animData => {
@@ -1818,16 +1824,30 @@ export class PlayScene extends FNFScene {
                                 });
                             }
                         }
+                        sprite.offsets[animData.anim] = animData.offsets;
                     });
                 }
 
+                sprite.playAnim = (anim) => {
+                    if (!this.anims.exists(`${sprite.charName}_${anim}`)) return;
+                    sprite.play(`${sprite.charName}_${anim}`);
+                    const ofs = sprite.offsets[anim] || [0,0];
+                    sprite.setPosition(sprite.baseX-ofs[0],sprite.baseY-ofs[1]);
+                }
+
+                sprite.hasDance = false;
+
                 if (this.anims.exists(`${charName}_idle`)) {
-                    sprite.play(`${charName}_idle`);
+                    sprite.playAnim("idle");
+                    sprite.beat = true;
                 } else if (this.anims.exists(`${charName}_danceLeft`)) {
-                    sprite.play(`${charName}_danceLeft`);
+                    sprite.playAnim("danceLeft");
+                    sprite.hasDance = true;
+                    sprite.left = true;
                 }
             } else {
                 sprite.setPosition(stagePos[0], stagePos[1]);
+                sprite.hasDance = false;
             }
 
             return sprite;
@@ -1841,6 +1861,8 @@ export class PlayScene extends FNFScene {
             this.gf.visible = false;
             this.player2.setPosition(this.gf.x,this.gf.y);
             this.player2.setDepth(this.gf.depth);
+            this.player2.baseX = this.gf.baseX;
+            this.player2.baseY = this.gf.baseY;
         }
 
         const camTargetX = this.player2.x + (this.player2.displayWidth / 2) + 150;
@@ -1923,7 +1945,44 @@ export class PlayScene extends FNFScene {
                         this.songStarted = true;
                 }
 
-            
+                if (this.gf && this.gf.visible) {
+                    if (this.gf.hasDance) {
+                        const  gfAnim = this.gf.left? "danceRight" : "danceLeft";
+                        this.gf.playAnim(gfAnim);
+                        this.gf.left = !this.gf.left;
+                    } else {
+                        if (this.gf.beat) {
+                            this.gf.playAnim("idle");
+                        }
+                        this.gf.beat = !this.gf.beat;
+                    }
+                }
+
+                if (this.player1 && this.player1.visible) {
+                    if (this.player1.hasDance) {
+                        const  player1Anim = this.player1.left? "danceRight" : "danceLeft";
+                        this.player1.playAnim(player1Anim);
+                        this.player1.left = !this.player1.left;
+                    } else {
+                        if (this.player1.beat) {
+                            this.player1.playAnim("idle");
+                        }
+                        this.player1.beat = !this.player1.beat;
+                    }
+                }
+
+                if (this.player2 && this.player2.visible) {
+                    if (this.player2.hasDance) {
+                        const  player2Anim = this.player2.left? "danceRight" : "danceLeft";
+                        this.player2.playAnim(player2Anim);
+                        this.player2.left = !this.player2.left;
+                    } else {
+                        if (this.player2.beat) {
+                            this.player2.playAnim("idle");
+                        }
+                        this.player2.beat = !this.player2.beat;
+                    }
+                }
             }
         }
     }
