@@ -1855,7 +1855,7 @@ export class PlayScene extends FNFScene {
         this.cameras.main.fadeIn(500, 0, 0, 0);
 
         this.crochet = (60 / this.conductor.curBPM) * 1000;
-        this.songTime = -crochet * 4;
+        this.songTime = -this.crochet * 4;
         this.songStarted = false;
 
         this.countDownCount = 0;
@@ -1931,7 +1931,7 @@ export class PlayScene extends FNFScene {
             this.conductor.update();
         }
 
-        if (this.conductor.beat) {
+        if (this.conductor.beat && this.ready) {
             switch(this.conductor.curBeat) {
                 case -4:
                     this.soundManager.playSE("intro3");
