@@ -1806,7 +1806,7 @@ export class PlayScene extends FNFScene {
                         if (!this.anims.exists(animKey)) {
                             const allFrames = this.textures.get(texKey).getFrameNames();
                             let matchedFrames = allFrames
-                                .filter(name => name.startsWith(animData.name))
+                                .filter(name => name.startsWith(animData.name) && /^\d+$/.test(name.slice(animData.name.length)))
                                 .sort();
 
                             if (animData.indices && animData.indices.length > 0) {
