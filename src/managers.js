@@ -306,6 +306,10 @@ export class EventBus {
             fn(payload)
         }
     }
+
+    clear() {
+        this.listeners = {};
+    }
 }
 
 export class Timeline {
@@ -315,17 +319,23 @@ export class Timeline {
         
         this.events = [];
         this.index = 0;
-  }
+    }
 
-  addEvent(time, type, value) {
-      this.events.push({
-          time: time,
-          type: type,
-          value: value
-      });
-      
-      this.events.sort((a, b) => a.time - b.time);
-  }
+    addEvent(time,type,v1,v2) {
+        this.events.push({
+            time: time,
+            type: type,
+            v1: v1,
+            v2: v2
+        });
+
+        this.events.sort((a, b) => a.time - b.time);
+    }
+
+    setEvents(events) {
+        this.events = events;
+        this.reset();
+    }
 
     update() {
         const songTime = this.conductor.songPosition;
@@ -335,7 +345,7 @@ export class Timeline {
         ) {
             const e = this.events[this.index];
             
-            this.bus.emit(e.type, e.value);
+            this.bus.emit(e.type,[e.v1,e.v2]);
             this.index++;
         }
     }
