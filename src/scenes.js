@@ -1584,10 +1584,10 @@ export class PlayScene extends FNFScene {
         if (this.data.assetsExist[`songs/${songName}/Voices.ogg`]) {
             this.load.audio("Voices", `${basePath}/songs/${songName}/Voices.ogg`);
         } else {
-            if (this.data.assetsExist[`songs/${songName}/Voices.ogg`]) {
+            if (this.data.assetsExist[`songs/${songName}/Voices-Player.ogg`]) {
                 this.load.audio("Voices-Player", `${basePath}/songs/${songName}/Voices-Player.ogg`);
             }
-            if (this.data.assetsExist[`songs/${songName}/Voices.ogg`]) {
+            if (this.data.assetsExist[`songs/${songName}/Voices-Opponent.ogg`]) {
                 this.load.audio("Voices-Opponent", `${basePath}/songs/${songName}/Voices-Opponent.ogg`);
             }
         }
