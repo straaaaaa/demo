@@ -1861,69 +1861,70 @@ export class PlayScene extends FNFScene {
     }
 
     onUpdate(time,delta) {
-        if (!this.songStarted && this.ready) {
-            this.songTime += delta;
-            this.conductor.update(this.songTime);
-        } else {
-            this.soundManager.update();
-            this.conductor.update();
-        }
-
-        if (this.conductor.beat && this.ready) {
-            switch(this.conductor.curBeat) {
-                case -4:
-                    this.soundManager.playSE("intro3");
-                    break;
-                case -3:
-                    this.soundManager.playSE("intro2");
-                    const img1 = this.add.image(640,360,"ready").setDepth(5000);
-                    this.tweens.add({
-                        targets: img1,
-                        alpha: 0,
-                        duration: this.crochet,
-                        ease: "Linear",
-                        onComplete: () => img1.destroy()
-                    })
-                    break;
-                case -2:
-                    this.soundManager.playSE("intro1");
-                    const img2 = this.add.image(640,360,"set").setDepth(5000);
-                    this.tweens.add({
-                        targets: img2,
-                        alpha: 0,
-                        duration: this.crochet,
-                        ease: "Linear",
-                        onComplete: () => img2.destroy()
-                    })
-                    break;
-                case -1:
-                    this.soundManager.playSE("introGo");
-                    const img3 = this.add.image(640,360,"go").setDepth(5000);
-                    this.tweens.add({
-                        targets: img3,
-                        alpha: 0,
-                        duration: this.crochet,
-                        ease: "Linear",
-                        onComplete: () => img3.destroy()
-                    })
-                    break;
-                case 0:
-                    const voicesKeys = {};
-                    if (this.cache.audio.exists("Voices-Player")) {
-                        alert("yeah");
-                        voicesKeys.player = "Voices-Player"
-                    if (this.cache.audio.exists("Voices-Opponent")) {
-                        voicesKeys.opponent = "Voices-Opponent"
-                    }
-                    } else {
-                        voicesKeys.player = "Voices";
-                    }
-                    this.soundManager.playSong("Inst",voicesKeys);
-
-                    this.songStarted = true;
+        if (this.ready) {
+            if (!this.songStarted) {
+                this.songTime += delta;
+                this.conductor.update(this.songTime);
+            } else {
+                this.soundManager.update();
+                this.conductor.update();
             }
 
+            if (this.conductor.beat) {
+                switch(this.conductor.curBeat) {
+                    case -4:
+                        this.soundManager.playSE("intro3");
+                        break;
+                    case -3:
+                        this.soundManager.playSE("intro2");
+                        const img1 = this.add.image(640,360,"ready").setDepth(5000);
+                        this.tweens.add({
+                            targets: img1,
+                            alpha: 0,
+                            duration: this.crochet,
+                            ease: "Linear",
+                            onComplete: () => img1.destroy()
+                        })
+                        break;
+                    case -2:
+                        this.soundManager.playSE("intro1");
+                        const img2 = this.add.image(640,360,"set").setDepth(5000);
+                        this.tweens.add({
+                            targets: img2,
+                            alpha: 0,
+                            duration: this.crochet,
+                            ease: "Linear",
+                            onComplete: () => img2.destroy()
+                        })
+                        break;
+                    case -1:
+                        this.soundManager.playSE("introGo");
+                        const img3 = this.add.image(640,360,"go").setDepth(5000);
+                        this.tweens.add({
+                            targets: img3,
+                            alpha: 0,
+                            duration: this.crochet,
+                            ease: "Linear",
+                            onComplete: () => img3.destroy()
+                        })
+                        break;
+                    case 0:
+                        const voicesKeys = {};
+                        if (this.cache.audio.exists("Voices-Player")) {
+                            voicesKeys.player = "Voices-Player"
+                        if (this.cache.audio.exists("Voices-Opponent")) {
+                            voicesKeys.opponent = "Voices-Opponent"
+                        }
+                        } else {
+                            voicesKeys.player = "Voices";
+                        }
+                        this.soundManager.playSong("Inst",voicesKeys);
+
+                        this.songStarted = true;
+                }
+
             
+            }
         }
     }
 }
