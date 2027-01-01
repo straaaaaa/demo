@@ -1882,6 +1882,8 @@ export class PlayScene extends FNFScene {
         this.cameras.main.centerOn(camTargetX,camTargetY);
     }
 
+    createStrumline() {}
+
     startCountdown(songInfo) {
         this.cameras.main.fadeIn(500, 0, 0, 0);
 
