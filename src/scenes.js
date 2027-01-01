@@ -1882,7 +1882,25 @@ export class PlayScene extends FNFScene {
         this.cameras.main.centerOn(camTargetX,camTargetY);
     }
 
-    createStrumline() {}
+    createStrumline() {
+        if (!this.anims.exists(anim)) {
+            const animations = ["left confirm","down confirm","up confirm","right confirm","left press","down press","up press","right press"];
+
+            for (const anim of animations) {
+                this.anims.create({
+                    key: anim,
+                    frames: this.anims.generateFrameNames("NOTE_assets",{
+                        prefix: anim,
+                        start: 0,
+                        end: 3,
+                        zeroPad: 4
+                    }),
+                    frameRate: 24,
+                    repeat: 0
+                });
+            }
+        }
+    }
 
     startCountdown(songInfo) {
         this.cameras.main.fadeIn(500, 0, 0, 0);
