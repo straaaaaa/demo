@@ -230,7 +230,7 @@
       "rotated": false,
       "trimmed": true,
       "spriteSourceSize": {
-        "x": null,
+        "x": 20,
         "y": 50,
         "w": 349,
         "h": 255

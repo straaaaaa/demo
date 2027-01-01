@@ -1883,10 +1883,10 @@ export class PlayScene extends FNFScene {
     }
 
     createStrumline() {
-        if (!this.anims.exists(anim)) {
-            const animations = ["left confirm","down confirm","up confirm","right confirm","left press","down press","up press","right press"];
+        const animations = ["left confirm","down confirm","up confirm","right confirm","left press","down press","up press","right press"];
 
-            for (const anim of animations) {
+        for (const anim of animations) {
+            if (!this.anims.exists(anim)) {
                 this.anims.create({
                     key: anim,
                     frames: this.anims.generateFrameNames("NOTE_assets",{
@@ -1898,6 +1898,46 @@ export class PlayScene extends FNFScene {
                     frameRate: 24,
                     repeat: 0
                 });
+            }
+        }
+
+        const colors = ["purple", "blue", "green", "red"];
+
+
+        for (const color of colors) {
+            for (let i = 1; i <= 2; i++) {
+                const animName = `note splash ${color} ${i}`;
+                const hurtAnimName = `hurt_${animName}`;
+
+                if (!this.anims.exists(animName)) {
+                    this.anims.create({
+                        key: animName,
+                        frames: this.anims.generateFrameNames("noteSplashes", {
+                            prefix: animName,
+                            start: 0,
+                            end: 3,
+                            zeroPad: 4
+                        }),
+                        frameRate: 24,
+                        repeat: 0,
+                        hideOnComplete: true
+                    });
+                }
+
+                if (!this.anims.exists(hurtAnimName)) {
+                    this.anims.create({
+                        key: hurtAnimName,
+                        frames: this.anims.generateFrameNames("HURTnoteSplashes", {
+                            prefix: animName,
+                            start: 0,
+                            end: 3,
+                            zeroPad: 4
+                        }),
+                        frameRate: 24,
+                        repeat: 0,
+                        hideOnComplete: true
+                    });
+                }
             }
         }
     }
