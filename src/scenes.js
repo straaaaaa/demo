@@ -1940,6 +1940,12 @@ export class PlayScene extends FNFScene {
                 }
             }
         }
+
+        this.opponentStrums = [];
+        this.playerStrums = [];
+
+        const dirs = ["LEFT", "DOWN", "UP", "RIGHT"];
+        const animDirs = ["left", "down", "up", "right"];
     }
 
     startCountdown(songInfo) {
